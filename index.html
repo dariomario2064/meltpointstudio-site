@@ -2261,6 +2261,9 @@ document.addEventListener('visibilitychange',()=>{ if(document.hidden){ cancelAn
 .dml{list-style:none;margin:16px 0 0;padding:0}.dml li{color:var(--bone);font-size:14px;padding:7px 0;border-top:1px solid rgba(255,255,255,.07);max-width:720px}
 .dmb .cta{flex:none;cursor:pointer;font:inherit;margin:0}
 @media(max-width:900px){.cpgrid{grid-template-columns:1fr}.dmb{flex-direction:column;align-items:flex-start}}
+
+/* gradient buttons: paint the gradient under the transparent border too (no light sliver at the edges) */
+*,*::before,*::after{background-origin:border-box!important}
 </style>
 <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-ask]');if(b&&window.mpAsk)window.mpAsk(b.getAttribute('data-ask'));});</script>
 </body>
