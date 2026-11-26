@@ -1497,11 +1497,12 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
   const card=d=>'<article class="rev"><div class="stars">★★★★★</div><p>This spot is saved for a real client in '+d.c+'. Work with me and your honest review goes right here.</p><div class="who"><div class="av">?</div><div><b>Your name here</b><small>'+d.f+' '+d.n+', '+d.c+'</small></div><span class="open">Spot open</span></div></article>';
   const REAL=[
     {n:'Ethan',w:'Liverpool, England',f:'🇬🇧',k:'Website build',t:"Dario did an absolutely fantastic job building my website. The 3D objects and interactive elements make the website look incredibly professional, modern, and unique. His attention to detail, creativity, and technical skills really stood out throughout the process. He understood my vision and brought it to life even better than I expected. Highly recommend Dario to anyone looking for a talented web developer who can deliver something truly impressive!"},
-    {n:'Klaudia',w:'Katowice, Poland',f:'🇵🇱',k:'Online store',t:"I'm absolutely delighted with my new cosmetics store website! Dario did an excellent job creating a beautiful, elegant design that perfectly matches my brand. Everything looks fantastic, and I'm really happy with the final result. Highly recommend his work!"}
+    {n:'Klaudia',w:'Katowice, Poland',f:'🇵🇱',k:'Online store',t:"I'm absolutely delighted with my new cosmetics store website! Dario did an excellent job creating a beautiful, elegant design that perfectly matches my brand. Everything looks fantastic, and I'm really happy with the final result. Highly recommend his work!"},
+    {n:'Daniel',w:'Manchester, England',f:'🇬🇧',k:'Website build',t:"Dario was an absolute pleasure to work with. Everything was delivered on time, communication was excellent, and he was always quick to solve any issues. Very professional, reliable, and dedicated. Honestly, couldn't have asked for anyone better!"}
   ];
   const esc=v=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;');
   const real=r=>'<article class="rev real"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>'+esc(r.t)+'</p><div class="who"><div class="av">'+r.n[0]+'</div><div><b>'+r.n+'</b><small>'+r.f+' '+r.w+'</small></div><span class="open kind">'+r.k+'</span></div></article>';
-  const OPEN=DEST.filter(d=>['London','New York','Dubai'].includes(d.n));
+  const OPEN=DEST.filter(d=>['London','Dubai'].includes(d.n));
   const row=REAL.map(real).join('')+OPEN.map(card).join('');
   track.innerHTML=row+row;
   const dl=document.getElementById('dests');
