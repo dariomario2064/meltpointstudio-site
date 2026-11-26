@@ -519,7 +519,7 @@ html[dir=rtl],html[dir=rtl] body{overflow-x:hidden;max-width:100%}
 .bm a{color:#ff9a8a;font-weight:600;text-decoration:none}
 .bm.typing{display:flex;gap:4px}.bm.typing i{width:6px;height:6px;border-radius:50%;background:var(--mute);animation:bt 1s infinite}.bm.typing i:nth-child(2){animation-delay:.15s}.bm.typing i:nth-child(3){animation-delay:.3s}
 @keyframes bt{50%{opacity:.25;transform:translateY(-3px)}}
-.botchips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 10px;scrollbar-width:none}
+.botchips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 12px 10px;max-height:104px;overflow-y:auto;scrollbar-width:thin}
 .botchips button{flex:none;font:500 12px 'Inter Tight',sans-serif;color:var(--bone);background:#1b0f0f;border:1px solid var(--line);border-radius:99px;padding:7px 11px;cursor:pointer}
 .botform{display:flex;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--line)}
 .botform input{flex:1;font:400 14px 'Inter Tight',sans-serif;color:var(--bone);background:#0e0808;border:1px solid var(--line);border-radius:99px;padding:11px 14px;outline:none}
@@ -1678,8 +1678,8 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
     {id:'extras',k:['extras','add ons','addons','add-ons','extra','إضافات'],en:`Extras you can add: extra page $150 · 3D hero object $700 · sound design $150 · copywriting $250 · launch promo video $250 · domain setup $50 · 1 month of updates $120.`,ar:`الإضافات: صفحة إضافية 150$ · مجسم ثلاثي الأبعاد 700$ · تصميم صوتي 150$ · كتابة المحتوى 250$ · فيديو ترويجي 250$ · إعداد النطاق 50$ · شهر تحديثات 120$.`},
     {id:'thanks',k:['thank','thanks','great','awesome','perfect','شكرا','شكرًا','ممتاز','رائع'],en:`You're welcome! Anything else?`,ar:`على الرحب والسعة! هل هناك شيء آخر؟`},
   ];
-  const UI={en:{title:'Meltpoint Assistant',sub:'Instant answers & quotes',ph:'Ask anything — e.g. “3D site in 1 week?”',hello:`Hi! 👋 I'm the Meltpoint assistant. Ask about prices, timelines or the process — I can even calculate a quote.`,chips:['How much is a 3D website?','How long does it take?','Can you upgrade my site?','Talk to Dario','Business automations'],unk:`I'm not sure about that one — but Dario can answer personally. Leave your details below:`,nudge:'Questions? Ask me 👋',btn:'Ask us',ln:'Your name',le:'Your email',lq:'Your question (optional)',ls:'Send to Dario',lok:'Thanks! Dario will get back to you soon ✓',lbad:'Please add your name and a valid email.',last:'One last step — send it directly: '},
-    ar:{title:'مساعد ميلت بوينت',sub:'إجابات وأسعار فورية',ph:'اسأل أي شيء — مثل "موقع ثلاثي الأبعاد خلال أسبوع؟"',hello:`أهلًا! 👋 أنا مساعد ميلت بوينت. اسألني عن الأسعار أو المدة أو طريقة العمل — ويمكنني حساب السعر لك.`,chips:['كم سعر الموقع ثلاثي الأبعاد؟','كم تستغرق المدة؟','هل تطور موقعي الحالي؟','أريد التواصل مع داريو','أتمتة الأعمال'],unk:`لست متأكدًا من ذلك — لكن داريو يمكنه الإجابة شخصيًا. اترك بياناتك أدناه:`,nudge:'لديك سؤال؟ اسألني 👋',btn:'اسألنا',ln:'اسمك',le:'بريدك الإلكتروني',lq:'سؤالك (اختياري)',ls:'أرسل إلى داريو',lok:'شكرًا! سيتواصل معك داريو قريبًا ✓',lbad:'يرجى إضافة اسمك وبريد صحيح.',last:'تبقّى خطوة: أرسل رسالتك مباشرة '}};
+  const UI={en:{title:'Meltpoint Assistant',sub:'Instant answers & quotes',ph:'Ask anything — e.g. “3D site in 1 week?”',hello:`Hi! 👋 I'm the Meltpoint assistant. Ask about prices, timelines or the process — I can even calculate a quote.`,chips:['See prices','How much is a 3D website?','How long does it take?','Which website do I need?','Business automations','Website chatbot for my business','Can you upgrade my site?','How does payment work?','Show me your work','How do revisions work?','Hosting & domain?','Contact & WhatsApp'],unk:`I'm not sure about that one — but Dario can answer personally. Leave your details below:`,nudge:'Questions? Ask me 👋',btn:'Ask us',ln:'Your name',le:'Your email',lq:'Your question (optional)',ls:'Send to Dario',lok:'Thanks! Dario will get back to you soon ✓',lbad:'Please add your name and a valid email.',last:'One last step — send it directly: '},
+    ar:{title:'مساعد ميلت بوينت',sub:'إجابات وأسعار فورية',ph:'اسأل أي شيء — مثل "موقع ثلاثي الأبعاد خلال أسبوع؟"',hello:`أهلًا! 👋 أنا مساعد ميلت بوينت. اسألني عن الأسعار أو المدة أو طريقة العمل — ويمكنني حساب السعر لك.`,chips:['عرض الأسعار','كم سعر الموقع ثلاثي الأبعاد؟','كم تستغرق المدة؟','أي موقع أحتاج؟','أتمتة الأعمال','روبوت محادثة لموقعي','هل تطور موقعي الحالي؟','كيف يتم الدفع؟','أمثلة على أعمالك','كم عدد التعديلات؟','الاستضافة والدومين؟','التواصل عبر واتساب'],unk:`لست متأكدًا من ذلك — لكن داريو يمكنه الإجابة شخصيًا. اترك بياناتك أدناه:`,nudge:'لديك سؤال؟ اسألني 👋',btn:'اسألنا',ln:'اسمك',le:'بريدك الإلكتروني',lq:'سؤالك (اختياري)',ls:'أرسل إلى داريو',lok:'شكرًا! سيتواصل معك داريو قريبًا ✓',lbad:'يرجى إضافة اسمك وبريد صحيح.',last:'تبقّى خطوة: أرسل رسالتك مباشرة '}};
   let reply; reply=function(q){ const ar=isAr(q), t=norm(q), L=ar?'ar':'en';
     // Effect gallery questions ("Pick your wow") get a direct answer instead of falling through to small talk.
     { const a2=ar||document.body.classList.contains('ar'), ch=UI[a2?'ar':'en'].chips;
@@ -1784,7 +1784,7 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
   const L=()=>document.body.classList.contains('ar')?'ar':'en';
   let last='';
   function paint(){ const l=L(); if(l===last) return; last=l; const u=UI[l]; $('botTitle').textContent=u.title; $('botSub').textContent=u.sub; $('botIn').placeholder=u.ph; $('botBtnTxt').textContent=u.btn; chips(u.chips); }
-  function chips(list){ $('botChips').innerHTML=(list||[]).map(c=>`<button type="button">${c}</button>`).join(''); }
+  function chips(list){ const ar=L()==='ar', all=UI[ar?'ar':'en'].chips; list=(list||[]).filter(c=>!ar||/[؀-ۿ]/.test(c)); for(const c of all){ if(guide||list.length>=8) break; if(!list.includes(c)) list.push(c); } $('botChips').scrollTop=0; $('botChips').innerHTML=list.map(c=>`<button type="button">${c}</button>`).join(''); }
   const MEM={h:[],t:null,v:0}; try{ Object.assign(MEM,JSON.parse(localStorage.getItem('mp-bot')||'{}')); }catch(_){}
   const save=()=>{ try{ MEM.t=ctx.type; MEM.h=MEM.h.slice(-16); localStorage.setItem('mp-bot',JSON.stringify(MEM)); }catch(_){} };
   if(MEM.t) ctx.type=MEM.t;
@@ -1812,7 +1812,7 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
     const ids=['work','faq','contact','worldwide','about']; let cur=null; for(const id of ids){ const el=document.getElementById(id); if(!el) continue; const r=el.getBoundingClientRect(); if(r.top<innerHeight*.5&&r.bottom>innerHeight*.3){ cur=id; break; } }
     if(cur==='work') return ar?['هل يمكنك بناء شيء مثل هذا؟','كم سعر الموقع ثلاثي الأبعاد؟']:['Can you build something like this?','How much is a 3D website?','Compare 3D vs animated'];
     if(cur==='contact') return ar?['كم تستغرق المدة؟','كيف يتم الدفع؟']:['How fast can you start?','How does payment work?','Talk to Dario'];
-    return UI[ar?'ar':'en'].chips.concat(ar?['أي موقع أحتاج؟']:['Which website do I need?']); }
+    return UI[ar?'ar':'en'].chips; }
   window.mpAsk=q=>{ open(); if(q) setTimeout(()=>ask(q),250); };
   $('botForm').onsubmit=e=>{ e.preventDefault(); const v=$('botIn').value.trim(); if(!v) return; $('botIn').value=''; ask(v); };
   let opened=false;
