@@ -202,6 +202,7 @@ footer a{color:var(--bone)}
 .slots button[aria-pressed=true]{background:linear-gradient(90deg,#ffb27a,#ff3d3d 55%,#b3123a);color:#fff;border-color:transparent}
 .slots button:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.fabs{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;gap:10px;align-items:center;flex-direction:row-reverse}.fwa{display:flex;align-items:center;gap:8px;background:#25d366;color:#06240f;font:600 14px "Inter Tight",sans-serif;padding:12px 16px 12px 13px;border-radius:99px;text-decoration:none;box-shadow:0 10px 30px rgba(37,211,102,.35)}.fwa svg,.fig svg{width:22px;height:22px}.fig{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%);box-shadow:0 10px 30px rgba(214,36,159,.35)}body.lock .fabs{display:none}@media(max-width:520px){.fwa span{display:none}.fwa{padding:12px}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* gradient buttons: paint the gradient under the transparent border too (no light sliver at the edges) */
@@ -219,7 +220,7 @@ footer a{color:var(--bone)}
   <p class="eyebrow">Business automations</p>
   <h1>Your business<br>on <em>autopilot.</em></h1>
   <p class="lede">Answer customers, book appointments, chase payments and send invoices — automatically, 24/7. <b>Try every automation live below</b>, so you know exactly what you're getting before you pay.</p>
-  <div class="cta"><a class="btn hot" href="#all">Try the live demos ↓</a><a class="btn" id="heroBook" href="#">Book a free call</a></div>
+  <div class="cta"><a class="btn hot" href="#all">Try the live demos ↓</a><a class="btn" id="heroBook" href="#">Book a free call</a><a class="btn" href="https://wa.me/16517034371?text=Hi%20Dario!%20I%27d%20like%20to%20know%20more%20about%20your%20business%20automations." target="_blank" rel="noopener">WhatsApp us</a></div>
   <div class="stats">
     <div class="stat"><b id="countA">47</b><span>ready-made automations</span></div>
     <div class="stat"><b>5–7</b><span>days to set up · 3–5 with express</span></div>
@@ -282,17 +283,18 @@ footer a{color:var(--bone)}
 <section class="sec wrap" style="text-align:center">
   <h2>Ready to <em>switch on?</em></h2>
   <p class="lede" style="margin:0 auto">Tell us what eats your time. We'll show you which automations fix it — free, no obligation.</p>
-  <div class="cta" style="justify-content:center"><a class="btn hot" id="footBook" href="#">Book a free call</a><a class="btn" href="/">See our websites</a></div>
+  <div class="cta" style="justify-content:center"><a class="btn hot" id="footBook" href="#">Book a free call</a><a class="btn" href="https://wa.me/16517034371?text=Hi%20Dario!%20I%27d%20like%20to%20automate%20my%20business." target="_blank" rel="noopener">WhatsApp us</a><a class="btn" href="/">See our websites</a></div>
 </section>
 </main>
 
-<footer><div class="wrap">© <span id="yr"></span> Meltpoint Studio · <a href="mailto:dario@meltpointstudio.com">dario@meltpointstudio.com</a> · <a href="/">meltpointstudio.com</a> · @meltpointstudio</div></footer>
+<footer><div class="wrap">© <span id="yr"></span> Meltpoint Studio · <a href="mailto:dario@meltpointstudio.com">dario@meltpointstudio.com</a> · <a href="https://wa.me/16517034371" target="_blank" rel="noopener">WhatsApp +1 (651) 703-4371</a> · <a href="/">meltpointstudio.com</a> · <a href="https://instagram.com/meltpointstudio" target="_blank" rel="noopener">Instagram @meltpointstudio</a></div></footer>
 
+<div class="fabs"><a class="fwa" href="https://wa.me/16517034371?text=Hi%20Dario!%20I%27d%20like%20to%20know%20more%20about%20your%20business%20automations." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg><span>WhatsApp</span></a><a class="fig" href="https://instagram.com/meltpointstudio" target="_blank" rel="noopener" aria-label="Meltpoint Studio on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a></div>
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt">
   <div class="sheet" id="sheet">
     <div class="shead"><div><span class="tier" id="mtier"></span> <span class="tag" id="mcat"></span><h3 id="mt"></h3></div><button class="x" id="mx" aria-label="Close">✕</button></div>
     <div class="demo"><h4>Live preview</h4><div id="mdemo"></div></div>
-    <div class="info"><h4>What it does</h4><p id="mdesc"></p><h4 style="margin-top:18px">What you get</h4><ul id="mget"></ul><div class="kv" id="mkv"></div><h4>Choose delivery</h4><div class="seg" id="mdel" role="group"><button type="button" data-d="std" aria-pressed="true">5–7 days</button><button type="button" data-d="exp" aria-pressed="false">3–5 days · +$400</button></div><div class="price" id="mtot" style="margin:4px 0 14px;font-size:14px"></div><a class="btn hot" id="mpay" href="/pay.html" style="width:100%;justify-content:center">Pay 50% deposit →</a><a class="btn" id="mbuy" href="#" style="width:100%;justify-content:center;margin-top:8px">Ask a question first</a><p class="note">Preview uses sample data. Your version uses your real details, prices and branding.</p></div>
+    <div class="info"><h4>What it does</h4><p id="mdesc"></p><h4 style="margin-top:18px">What you get</h4><ul id="mget"></ul><div class="kv" id="mkv"></div><h4>Choose delivery</h4><div class="seg" id="mdel" role="group"><button type="button" data-d="std" aria-pressed="true">5–7 days</button><button type="button" data-d="exp" aria-pressed="false">3–5 days · +$400</button></div><div class="price" id="mtot" style="margin:4px 0 14px;font-size:14px"></div><a class="btn hot" id="mpay" href="/pay.html" style="width:100%;justify-content:center">Pay 50% deposit →</a><a class="btn" id="mwa" href="https://wa.me/16517034371" target="_blank" rel="noopener" style="width:100%;justify-content:center;margin-top:8px">Ask on WhatsApp</a><a class="btn" id="mbuy" href="#" style="width:100%;justify-content:center;margin-top:8px">Ask by email</a><p class="note">Preview uses sample data. Your version uses your real details, prices and branding.</p></div>
   </div>
 </div>
 
@@ -636,6 +638,7 @@ function open(a){clearTimers();last=document.activeElement;var T=TIERS[a.t];
   $('mt').textContent=a.n;$('mcat').textContent=a.c;var mt=$('mtier');mt.className='tier '+a.t;mt.textContent=T.n;
   $('mdesc').textContent=a.d;$('mget').innerHTML=a.g.map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
   $('mkv').innerHTML='<span>Setup</span><b>from '+T.set+'</b><span>Monthly care</span><b>'+T.mo+'</b><span>Ready in</span><b>'+T.days+'</b><span>Express</span><b>3–5 days · +$400</b>';
+  $('mwa').href='https://wa.me/16517034371?text='+encodeURIComponent('Hi Dario! I\'m interested in the "'+a.n+'" automation.');
   cur=a;del='std';[].forEach.call($('mdel').children,function(x){x.setAttribute('aria-pressed',x.getAttribute('data-d')==='std'?'true':'false')});payUpd();
   $('mbuy').href=mailto('Automation: '+a.n,'Hi Dario,\n\nI\'m interested in the "'+a.n+'" automation.\n\nMy business: \nWhat I\'d like it to do: \nBest way to reach me: \n\nThanks!');
   var d=$('mdemo');d.innerHTML='';E[a.demo[0]](d,a.demo[1]);
