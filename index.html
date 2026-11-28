@@ -1830,10 +1830,13 @@ float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),
 float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<3;i++){v+=a*n2(p);p*=2.03;a*=.5;}return v*1.15;}`;
 const STITLES=[['3D','WEBSITES'],['ANIMATED','SITES'],['LANDING','PAGES'],['PORT','FOLIOS'],['BUSINESS','SITES'],['PRODUCT','SHOWCASE']];
 function sTex(a,b,i){ const c=document.createElement('canvas'); c.width=1024; c.height=640; const x=c.getContext('2d');
-  x.fillStyle='#fff'; x.font='800 132px Syne, Inter Tight, sans-serif'; x.fillText(a,70,300); x.fillText(b,70,430);
-  x.font='500 20px JetBrains Mono, monospace'; x.fillStyle='rgba(255,255,255,.85)'; x.fillText('MELTPOINT STUDIO',70,80); x.fillText('0'+(i+1)+' / 06',860,80);
-  [0,1,2].forEach(k=>x.fillRect(70+k*44,520,28,4)); x.strokeStyle='rgba(255,255,255,.8)'; x.lineWidth=2; x.beginPath(); x.roundRect(700,500,250,56,28); x.stroke(); x.fillText('EXPLORE →',760,535);
-  const t=new THREE.CanvasTexture(c); t.anisotropy=8; return t; }
+  const draw=()=>{ x.clearRect(0,0,1024,640);
+    let fs=132; const fit=()=>{ x.font='800 '+fs+'px Syne, Inter Tight, sans-serif'; return Math.max(...STITLES.flat().map(w=>x.measureText(w).width)); };
+    while(fit()>850&&fs>60) fs-=4;
+    x.fillStyle='#fff'; x.fillText(a,80,300); x.fillText(b,80,300+fs);
+    x.font='500 20px JetBrains Mono, monospace'; x.fillStyle='rgba(255,255,255,.85)'; x.fillText('MELTPOINT STUDIO',80,80); x.fillText('0'+(i+1)+' / 06',850,80);
+    [0,1,2].forEach(k=>x.fillRect(80+k*44,520,28,4)); x.strokeStyle='rgba(255,255,255,.8)'; x.lineWidth=2; x.beginPath(); x.roundRect(690,500,250,56,28); x.stroke(); x.fillText('EXPLORE →',750,535); };
+  draw(); const t=new THREE.CanvasTexture(c); t.anisotropy=8; return t; }
 const svs=`uniform float uTime,uMelt;varying vec2 vUv;
 ${NOISE}
 void main(){ vUv=uv; vec3 p=position; p.z+=sin(p.x*1.6+uTime*.8)*.04;
