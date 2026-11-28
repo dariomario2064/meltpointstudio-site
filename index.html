@@ -12,7 +12,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffb27a'/%3E%3Cstop offset='.5' stop-color='%23ff3d3d'/%3E%3Cstop offset='1' stop-color='%23b3123a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0606'/%3E%3Cpath d='M32 9C32 9 15 30 15 41a17 17 0 0 0 34 0C49 30 32 9 32 9z' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='42' r='5' fill='%230b0606'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@600;800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#0b0606;--bone:#f4eee8;--mute:#a49aa8;--clay:#ff5a4e;--line:rgba(243,241,255,.13)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -126,26 +126,26 @@ footer{position:relative;z-index:2;display:flex;justify-content:space-between;fl
 }
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
 .pills span{font:500 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:9px 14px;background:rgba(11,6,6,.4);}
-.studio .col.wide{max-width:1180px;margin:0 auto}
+
 .stage{display:grid;grid-template-columns:1fr 70px 1.25fr;align-items:center;margin-top:34px;border:1px solid var(--line);border-radius:28px;padding:30px;background:rgba(19,11,11,.82);box-shadow:0 40px 120px rgba(0,0,0,.5)}
-.desk{position:relative}
-.dev{width:100%;display:block}
+
+
 .head{animation:bob 3.2s ease-in-out infinite;transform-origin:160px 160px}
 @keyframes bob{50%{transform:translateY(2px) rotate(-1deg)}}
-.eyes{animation:blink 4.5s infinite;transform-origin:160px 117px}
+
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-.refl{animation:refl 1.4s linear infinite}
+
 @keyframes refl{to{transform:translateY(-8px)}}
-.hand{animation:type .22s ease-in-out infinite alternate}
-.hr{animation-delay:.11s}
+
+
 @keyframes type{to{transform:translateY(-3px)}}
-.stage.idle .hand,.stage.idle .refl{animation-play-state:paused}
-.lid-dot{animation:pulse 2s ease-in-out infinite}
+
+
 @keyframes pulse{50%{opacity:.4}}
-.steam{animation:steam 2.6s ease-in-out infinite;opacity:0}
-.s2{animation-delay:1.3s}
+
+
 @keyframes steam{0%{opacity:0;transform:translateY(4px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-10px)}}
-.term{position:relative;margin-top:-6px;border:1px solid var(--line);border-radius:14px;background:#0d0c0c;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+
 .bar{display:flex;align-items:center;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:rgba(19,11,11,.02)}
 .bar i{width:9px;height:9px;border-radius:50%;background:#3a3836}
 .bar i:first-child{background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
@@ -154,47 +154,47 @@ footer{position:relative;z-index:2;display:flex;justify-content:space-between;fl
 #tty .c{color:var(--clay)}#tty .g{color:#5fd38d}#tty .m{color:var(--mute)}
 #tty .cur{display:inline-block;width:7px;height:13px;background:var(--clay);vertical-align:-2px;animation:cur 1s steps(1) infinite}
 @keyframes cur{50%{opacity:0}}
-.flow{display:flex;justify-content:center;gap:8px;position:relative;height:2px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
-.flow span{width:6px;height:6px;border-radius:50%;background:var(--clay);box-shadow:0 0 12px var(--clay);position:absolute;top:-2px;left:0;opacity:0}
-.stage.gen .flow span{animation:fly 1.2s linear infinite}
-.flow span:nth-child(2){animation-delay:.4s!important}.flow span:nth-child(3){animation-delay:.8s!important}
+
+
+
+
 @keyframes fly{0%{left:0;opacity:0}20%{opacity:1}80%{opacity:1}100%{left:100%;opacity:0}}
-.browser{border:1px solid var(--line);border-radius:16px;background:#0f0e0e;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+
 .url{flex:1;margin-left:10px;display:flex;align-items:center;gap:7px;background:rgba(19,11,11,.05);border-radius:8px;padding:6px 10px;font:400 10.5px 'JetBrains Mono',monospace;color:var(--mute)}
-.lock{width:7px;height:8px;border-radius:2px;background:var(--mute)}
+
 .view{position:relative;height:312px;padding:18px;display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:auto 1fr auto;gap:14px;background:radial-gradient(80% 70% at 75% 40%,rgba(179,18,58,.0),transparent);transition:background 1s}
 .b{border-radius:10px;background:linear-gradient(90deg,rgba(19,11,11,.04),rgba(19,11,11,.09),rgba(19,11,11,.04));background-size:200% 100%;animation:shim 1.4s linear infinite;opacity:0;transform:translateY(10px) scale(.98);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
 @keyframes shim{to{background-position:-200% 0}}
 .b>*{opacity:0;transition:opacity .6s .2s}
-.b1{grid-column:1/-1;height:30px;display:flex;justify-content:space-between;align-items:center;padding:0 12px}
-.b2{min-height:170px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.b3{min-height:170px;position:relative}
-.b4{grid-column:1/-1;height:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0}
-.s1 .b1,.s2 .b2,.s3 .b3,.s3 .b4{opacity:1;transform:none}
-.done .b{animation:none;background:transparent}
-.done .b>*{opacity:1}
-.done .view{background:radial-gradient(80% 70% at 75% 40%,rgba(179,18,58,.22),transparent 70%)}
+
+
+
+
+
+
+
+
 .logo{font:600 11px 'Inter Tight';letter-spacing:.3em}
 .links{display:flex;gap:10px}.links u{width:26px;height:4px;border-radius:2px;background:rgba(238,240,245,.3)}
-.b2 small{font:500 9px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
-.b2 strong{font:400 34px/.95 'Syne',sans-serif}
-.b2 strong em{color:var(--clay)}
-.b2 a{align-self:flex-start;font-size:11px;font-weight:600;background:var(--bone);color:#fff;padding:7px 12px;border-radius:99px}
-.orb .core{position:absolute;inset:28%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3ea,#ff9a6c 30%,#b0452a 65%,#2a120c);box-shadow:0 0 50px rgba(255,138,92,.6)}
-.orb .ring{position:absolute;inset:12%;border-radius:50%;border:1.5px solid rgba(238,240,245,.55);transform:rotateX(70deg);animation:spin 6s linear infinite}
-.orb .r2{inset:6%;border-color:rgba(179,18,58,.7);transform:rotateY(70deg);animation-duration:9s}
-.orb{perspective:400px}
+
+
+
+
+
+
+
+
 @keyframes spin{to{transform:rotateX(70deg) rotateZ(360deg)}}
-.orb .r2{animation-name:spin2}@keyframes spin2{to{transform:rotateY(70deg) rotateZ(360deg)}}
-.b4>div{border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;gap:10px;padding:0 12px}
-.b4 i{width:16px;height:16px;border-radius:5px;background:var(--clay);opacity:.85}
-.b4 u{flex:1;height:5px;border-radius:3px;background:rgba(238,240,245,.25)}
+@keyframes spin2{to{transform:rotateY(70deg) rotateZ(360deg)}}
+
+
+
 .live{margin-left:8px;display:flex;align-items:center;gap:7px;font:500 10px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;background:#0b0606;border:1px solid rgba(95,211,141,.5);color:#5fd38d;padding:7px 11px;border-radius:99px;opacity:0;transform:scale(.8);transition:all .5s cubic-bezier(.3,1.6,.5,1)}
 .live i{width:6px;height:6px;border-radius:50%;background:#5fd38d;box-shadow:0 0 10px #5fd38d}
-.s5 .live{opacity:1;transform:none}
-.phases{display:flex;gap:10px;justify-content:center;margin-top:20px}
-.phases span{font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:8px 14px;transition:all .4s}
-.phases span.on{color:#fff;background:var(--clay);border-color:var(--clay)}
+
+
+
+
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .svc>div{border:1px solid var(--line);border-radius:16px;padding:18px;background:rgba(11,6,6,.55);transition:border-color .3s,transform .3s}
 .svc>div:hover{border-color:var(--clay);transform:translateY(-3px)}
@@ -215,22 +215,22 @@ footer{position:relative;z-index:2;display:flex;justify-content:space-between;fl
 .tryit p b{color:var(--bone);font-weight:500}
 @media (max-width:900px){
   .stage{grid-template-columns:1fr;padding:18px;gap:0}
-  .desk{display:grid;grid-template-columns:.9fr 1.1fr;gap:12px;align-items:end}
-  .term{margin-top:0}
+  
+  
   #tty{height:150px;font-size:9.5px;padding:10px}
-  .flow{height:36px;width:2px;margin:0 auto;background:linear-gradient(transparent,var(--line),transparent)}
-  .flow span{left:-2px!important}
+  
+  
   @keyframes fly{0%{top:0;opacity:0}20%{opacity:1}80%{opacity:1}100%{top:100%;opacity:0}}
-  .stage.gen .flow span{animation-name:flyv}
+  
   .view{height:250px;padding:12px;gap:10px}
-  .b2,.b3{min-height:130px}.b2 strong{font-size:26px}
+  
 }
 @keyframes flyv{0%{top:0;opacity:0}20%{opacity:1}80%{opacity:1}100%{top:100%;opacity:0}}
 @media (max-width:760px){
   .studio{align-items:center;padding-top:90px}
   .studio::before{display:none}
-  .desk{grid-template-columns:1fr}
-  .dev{max-width:220px;margin:0 auto}
+  
+  
   .svc{grid-template-columns:1fr 1fr;gap:10px}.svc>div{padding:14px}.svc p{font-size:13px}
   .plat li{flex-direction:column;gap:2px}.plat li span{text-align:left}
 }
@@ -348,7 +348,7 @@ h1 em,h2 em{font-style:normal;color:var(--clay)}
 h1{font-size:clamp(60px,9.6vw,150px);line-height:.88}
 .brand i{box-shadow:0 0 0 4px rgba(179,18,58,.15)}
 .stage{background:#100909;--bone:#ece7df;--mute:#9a948b;--line:rgba(236,231,223,.14);color:#ece7df;--clay:#b69cff}
-.stage .b2 a{color:#121214}
+
 .stage .live{background:#121214}
 .nav{background:rgba(11,6,6,.94);border-bottom:1px solid var(--line)}
 .card,.svc>div,.plat,.opt,.spd,.add,.tl,.sum{box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 24px 60px rgba(0,0,0,.35)}
@@ -360,7 +360,7 @@ body.bp{--ink:#0c2747}
 body.bp .card,body.bp .svc>div,body.bp .plat{background:rgba(12,39,71,.6)}
 
 .navlink{color:#111319}
-.stage .b2 a{color:#111319}
+
 
 h1,h2{letter-spacing:0;font-weight:400;text-transform:uppercase}
 h1{font-size:clamp(38px,6.2vw,100px);line-height:1}
@@ -374,11 +374,11 @@ h1 em,h2 em{font-style:normal;color:transparent;background:linear-gradient(90deg
 .cta,.navlink{background:linear-gradient(90deg,#ffb27a,#b3123a,#ff3d3d);color:#0b0606;border:0}
 .brand i{background:linear-gradient(135deg,#ffb27a,#ff3d3d);box-shadow:0 0 14px #b3123a}
 .tools button[aria-pressed=true]{background:linear-gradient(90deg,#b3123a,#ff3d3d);color:#0b0606;border-color:transparent}
-.step span,.badge,.phases span.on{background:linear-gradient(90deg,#ffb27a,#b3123a,#ff3d3d);color:#0b0606;border-color:transparent}
+.step span,.badge{background:linear-gradient(90deg,#ffb27a,#b3123a,#ff3d3d);color:#0b0606;border-color:transparent}
 .hold{background:conic-gradient(from 0deg,#ffb27a,#b3123a calc(var(--p)*.5turn),#ff3d3d calc(var(--p)*1turn),rgba(243,241,255,.12) 0)}
 .card,.svc>div,.plat,.opt,.spd,.add,.tl,.sum{border-color:rgba(179,18,58,.18)}
 .nav{background:rgba(11,6,6,.7)}
-.stage .b2 a{color:#111}
+
 .sec .col{position:relative}
 .sec .col::before{content:"";position:absolute;inset:-70px -110px;background:radial-gradient(closest-side,rgba(11,6,6,.78),rgba(11,6,6,.45) 60%,transparent);z-index:-1;pointer-events:none}
 .studio .col::before,.apart .col::before{display:none}
@@ -420,18 +420,17 @@ h1 em{font-size:1.12em}
 @media (max-width:600px){.upfields{grid-template-columns:1fr}.mode button{padding:10px 12px}}
 .band{position:relative;z-index:2;padding:110px clamp(20px,6vw,96px);background:rgba(11,6,6,.96)}
 .bwrap{max-width:1240px;margin:0 auto}
-#worldwide .wgrid{display:none}
 .augrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}.acards{display:grid;gap:10px;margin:28px 0 14px}.acard{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;text-decoration:none;color:var(--bone);border:1px solid rgba(255,122,92,.4);background:linear-gradient(135deg,rgba(255,178,122,.08),rgba(179,18,58,.16));transition:transform .2s,border-color .2s}.acard:hover{transform:translateX(4px);border-color:rgba(255,122,92,.9)}.acard b{font:700 17px/1.2 Syne,sans-serif}.acard em{font-style:normal;color:#ffb27a;font:500 11px "JetBrains Mono",monospace;letter-spacing:.05em;white-space:nowrap}.anote{color:var(--mute);font-size:14px;margin-bottom:18px}.aulive{display:grid;gap:14px;justify-items:center}.auphone{width:min(360px,100%);border-radius:30px;border:1px solid rgba(255,122,92,.35);background:#0e1512;overflow:hidden;box-shadow:0 30px 80px -30px rgba(255,61,61,.45),0 0 0 8px rgba(255,255,255,.03)}.auph{display:flex;align-items:center;gap:10px;padding:14px 16px;background:#12201a;font:600 15px "Inter Tight",sans-serif;color:#eafff3}.auph i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:700 12px "Inter Tight",sans-serif;font-style:normal;background:#25d366;color:#06240f}.auph small{display:block;font-weight:400;font-size:11.5px;color:#7fdca5}.aulivebadge{margin-left:auto;font:600 10px "JetBrains Mono",monospace;letter-spacing:.12em;color:#fff;background:#e0364a;padding:4px 8px;border-radius:99px;animation:aupulse 1.6s infinite}@keyframes aupulse{50%{opacity:.45}}.aumsgs{height:330px;padding:14px;display:flex;flex-direction:column;gap:8px;overflow:hidden;justify-content:flex-end;background:radial-gradient(circle at 20% 0%,rgba(37,211,102,.06),transparent 60%)}.aum{max-width:82%;padding:9px 12px;border-radius:16px;font:400 14px/1.4 "Inter Tight",sans-serif;animation:auin .35s ease both}.aum.c{align-self:flex-end;background:#0f6b4f;color:#eafff3;border-bottom-right-radius:5px}.aum.b{align-self:flex-start;background:#1c2a24;color:#eafff3;border:1px solid rgba(255,255,255,.06);border-bottom-left-radius:5px}.aum small{display:block;font-size:10.5px;opacity:.6;margin-top:3px;text-align:right}.autyping{align-self:flex-start;display:flex;gap:4px;padding:11px 13px;border-radius:16px;background:#1c2a24}.autyping i{width:6px;height:6px;border-radius:50%;background:#7fdca5;animation:audot 1s infinite}.autyping i:nth-child(2){animation-delay:.15s}.autyping i:nth-child(3){animation-delay:.3s}@keyframes audot{50%{transform:translateY(-4px);opacity:.4}}.aulog{width:min(360px,100%);display:grid;gap:7px;min-height:212px;align-content:start}.aulg{display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:14px;border:1px solid rgba(255,122,92,.35);background:rgba(255,90,78,.08);color:#ffd9c7;font:500 13px "Inter Tight",sans-serif;animation:auin .4s ease both}.aulg b{color:#fff;font-weight:600}.aulg .ok{margin-left:auto;color:#5fd38d;font:600 11px "JetBrains Mono",monospace}@keyframes auin{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}@media(max-width:900px){.augrid{grid-template-columns:1fr;gap:34px}.aulive{order:-1}}
 
 .agrid{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
 .avatar{position:relative;text-align:center}.avatar svg{width:100%;max-width:280px;filter:drop-shadow(0 20px 60px rgba(255,61,61,.25))}
-.aimg-note{display:block;margin-top:10px;font:400 11px 'JetBrains Mono',monospace;color:var(--mute);opacity:.6}
+
 .about .lede{max-width:620px}
 .sig{margin-top:22px;font:italic 400 26px 'Instrument Serif',serif;background:linear-gradient(90deg,#ffb27a,#ff3d3d);-webkit-background-clip:text;background-clip:text;color:transparent}
-.pgrid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
-.pr4{border:1px solid rgba(255,90,78,.2);border-radius:18px;padding:22px;background:rgba(19,11,11,.9)}
-.pr4 b{display:block;font-size:17px;font-weight:600;margin-bottom:8px}.pr4 b::before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;margin-right:10px;font-size:12px;color:#0b0606;background:linear-gradient(135deg,#ffb27a,#ff3d3d)}
-.pr4 p{color:var(--mute);font-size:14px}
+
+
+
+
 .fgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
 .qs details{border-top:1px solid var(--line);padding:4px 0}.qs details:last-child{border-bottom:1px solid var(--line)}
 .qs summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-size:17px;font-weight:500}
@@ -459,24 +458,90 @@ h1 em{font-size:1.12em}
 .wa:hover{transform:translateY(-2px)}.wa svg{width:22px;height:22px}
 .ig{position:fixed;right:172px;bottom:18px;z-index:20;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%);box-shadow:0 10px 30px rgba(214,36,159,.35);transition:transform .2s}.ig:hover{transform:translateY(-2px)}.ig svg{width:22px;height:22px}
 body.pp .wa,body.lg .wa,body.pp .ig,body.lg .ig{display:none}
-.concepts{margin-top:16px}
-.cnote{color:var(--mute);font-size:13.5px;margin-bottom:10px}.cnote b{color:var(--bone);font-weight:500}
-.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.cc small{display:block;margin-top:8px;font:500 9.5px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.cm{position:relative;height:130px;border-radius:14px;overflow:hidden;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;border:1px solid var(--line)}
-.cm b{font:800 17px 'Syne',sans-serif;letter-spacing:-.01em}.cm span{font-size:11px;opacity:.85}
-.cafe .cm{background:radial-gradient(circle at 80% 20%,#c9814b,#3b2116 60%,#1b0f0a);color:#fbe9d9}
-.cafe .cm i{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:#f3d3b1;box-shadow:inset -6px -6px 0 #7a4a2c}
-.cafe .cm u{display:block;height:5px;width:70%;border-radius:3px;background:rgba(251,233,217,.4)}.cafe .cm u.s{width:45%}
-.launch .cm{background:linear-gradient(135deg,#0d1b3d,#1f0d3d);color:#e8ecff}
-.launch .cm i{position:absolute;top:16px;left:50%;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#7aa2ff 40%,#2a3fc4);box-shadow:0 0 30px #b3123a}
-.launch .cm em,.shop .cm em{font-style:normal;align-self:flex-start;font-size:10.5px;font-weight:600;background:#fff;color:#111;border-radius:99px;padding:4px 9px}
-.shop .cm{background:#f1ede6;color:#141414}
-.pp3{display:flex;gap:6px;margin:2px 0 4px}.pp3 s{flex:1;height:44px;border-radius:8px;background:linear-gradient(160deg,#d9cfc2,#b9ab98);text-decoration:none}.pp3 s:nth-child(2){background:linear-gradient(160deg,#2b2b2b,#555)}
-.shop .cm em{background:#141414;color:#fff}
-.prod .cm{background:radial-gradient(circle at 50% 40%,#2a2f3a,#0b0d12 70%);color:#eef3ff;align-items:center;text-align:center}
-.ring3{position:absolute;top:18px;left:50%;width:64px;height:64px;margin-left:-32px;border-radius:50%;border:2px solid rgba(160,200,255,.7);transform:rotateX(65deg);animation:r3 4s linear infinite;box-shadow:0 0 22px rgba(120,170,255,.5)}
-@keyframes r3{to{transform:rotateX(65deg) rotateZ(360deg)}}
+.themes{margin-top:18px}
+.thhead{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:8px 0 18px}.thpill{cursor:default;font-size:19px;padding:17px 26px}.thpill:hover{transform:none}.thic{font-size:20px;margin-right:4px}.thsub{color:var(--mute);font-size:14.5px;max-width:520px}.thgo{justify-self:start;margin-top:4px}.stchg{margin-left:6px;font-size:.85em;color:var(--clay);text-decoration:underline}@media(max-width:520px){.thpill{font-size:16.5px;padding:15px 20px}}
+.thwrap{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.thlist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.thb{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,122,92,.28);background:rgba(255,90,78,.06);color:#ffd9c7;cursor:pointer;font:500 13.5px 'Inter Tight',sans-serif;transition:background .2s,border-color .2s,transform .2s}
+.thb:hover,.thb[aria-selected=true]{border-color:rgba(255,122,92,.9);background:linear-gradient(120deg,rgba(255,178,122,.16),rgba(179,18,58,.22));color:#fff;transform:translateY(-2px)}
+.thb .sw{display:flex;flex:0 0 auto}.thb .sw s{width:14px;height:14px;border-radius:50%;margin-left:-4px;border:1.5px solid #120a0a;text-decoration:none}.thb .sw s:first-child{margin-left:0}
+.thb small{display:block;font:500 9.5px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:2px}
+.thstage{border-radius:18px;overflow:hidden;border:1px solid rgba(255,122,92,.35);background:#111;box-shadow:0 30px 70px -30px rgba(255,61,61,.4)}
+.thbar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#1b1415;border-bottom:1px solid rgba(255,255,255,.06)}.thbar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.thbar i:nth-child(2){background:#febc2e}.thbar i:nth-child(3){background:#28c840}
+.thbar span{margin-left:10px;flex:1;max-width:240px;font:500 10.5px 'JetBrains Mono',monospace;color:#b9a9a6;background:rgba(255,255,255,.06);border-radius:99px;padding:4px 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.thview{position:relative;height:420px;overflow:hidden}
+.tp{position:absolute;inset:0;padding:16px 20px;display:flex;flex-direction:column;gap:14px;animation:tpin .45s ease both;font-family:'Inter Tight',sans-serif}
+@keyframes tpin{from{opacity:0;transform:scale(.985) translateY(6px)}to{opacity:1;transform:none}}
+.tp nav{display:flex;align-items:center;gap:14px;font-size:11px}.tp nav b{font-size:15px;margin-right:auto;letter-spacing:.02em}.tp nav em{font-style:normal;padding:6px 12px;border-radius:99px;font-weight:600}
+.tp .hero{flex:1;display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:center}
+.tp small.ey{font:600 9.5px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;opacity:.8}
+.tp h4{font-size:30px;line-height:1.02;margin:8px 0 10px}.tp p{font-size:12px;line-height:1.5;opacity:.8;max-width:260px}
+.tp a{display:inline-block;margin-top:14px;padding:9px 16px;border-radius:99px;font-size:12px;font-weight:600;text-decoration:none}
+.tp .hv{height:100%;min-height:170px;position:relative;border-radius:16px;overflow:hidden}
+.tp .row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tp .row div{height:64px;border-radius:12px;padding:10px;font-size:10.5px;font-weight:600;display:flex;align-items:flex-end}
+/* 1 luxe */
+.t-luxe{background:#f5efe6;color:#2a211b}.t-luxe nav b{font:400 20px 'Instrument Serif',serif;letter-spacing:.2em}.t-luxe nav em{background:#2a211b;color:#f5efe6}
+.t-luxe h4{font:italic 400 38px/1 'Instrument Serif',serif}.t-luxe a{background:#2a211b;color:#f5efe6;border-radius:0;letter-spacing:.14em;text-transform:uppercase;font-size:10px}
+.t-luxe .hv{background:linear-gradient(180deg,#e6d6c2,#c7a985);border-radius:200px 200px 10px 10px}.t-luxe .hv:after{content:"";position:absolute;left:30%;right:30%;bottom:18%;height:46%;border-radius:40px 40px 8px 8px;background:linear-gradient(160deg,#fff7ee,#d9bfa0);box-shadow:0 18px 30px rgba(80,50,20,.25)}
+.t-luxe .row div{background:#ebe1d4;color:#6b5848}
+/* 2 neon */
+.t-neon{background:radial-gradient(circle at 80% 30%,#1a0b3a,#05030c 60%);color:#e9fbff}.t-neon nav b{font:800 16px 'Syne',sans-serif;color:#33f5ff}.t-neon nav em{background:transparent;border:1px solid #ff2bd6;color:#ff7be6}
+.t-neon h4{font:800 38px/1 'Syne',sans-serif;text-transform:uppercase;background:linear-gradient(90deg,#33f5ff,#ff2bd6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.t-neon a{background:linear-gradient(90deg,#33f5ff,#ff2bd6);color:#05030c;box-shadow:0 0 24px rgba(255,43,214,.5)}
+.t-neon .hv{background:linear-gradient(transparent 60%,rgba(51,245,255,.25)),repeating-linear-gradient(90deg,rgba(51,245,255,.25) 0 1px,transparent 1px 26px),repeating-linear-gradient(0deg,rgba(255,43,214,.25) 0 1px,transparent 1px 26px);border:1px solid rgba(51,245,255,.3)}
+.t-neon .hv:after{content:"";position:absolute;left:50%;top:50%;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;border:3px solid #33f5ff;box-shadow:0 0 30px #33f5ff,inset 0 0 30px #ff2bd6;animation:tspin 6s linear infinite}
+@keyframes tspin{to{transform:rotate(360deg) scale(1.04)}}
+.t-neon .row div{background:rgba(255,255,255,.04);border:1px solid rgba(51,245,255,.25);color:#9ff9ff}
+/* 3 cafe */
+.t-cafe{background:#2b1810;color:#f7e6d3}.t-cafe nav b{font:800 16px 'Syne',sans-serif;color:#f2b880}.t-cafe nav em{background:#f2b880;color:#2b1810}
+.t-cafe h4{font:800 36px/1.02 'Syne',sans-serif}.t-cafe h4 i{font:italic 400 1.1em 'Instrument Serif',serif;color:#f2b880}
+.t-cafe a{background:#f2b880;color:#2b1810}
+.t-cafe .hv{background:radial-gradient(circle at 50% 45%,#c98a52,#5a3320 70%)}.t-cafe .hv:before{content:"";position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;background:radial-gradient(circle,#3a1f12 50%,#f7e6d3 51%,#f7e6d3 60%,transparent 61%);box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.t-cafe .row div{background:#3d2418;color:#f2b880}
+/* 4 brutal */
+.t-brutal{background:#ffe600;color:#0a0a0a}.t-brutal nav b{font:800 18px 'Syne',sans-serif}.t-brutal nav em{background:#0a0a0a;color:#ffe600;border-radius:0}
+.t-brutal h4{font:800 44px/.88 'Syne',sans-serif;text-transform:uppercase;letter-spacing:-.03em}
+.t-brutal a{background:#0a0a0a;color:#ffe600;border-radius:0;box-shadow:5px 5px 0 #ff3b30}
+.t-brutal .hv{background:#0a0a0a;border-radius:0;border:3px solid #0a0a0a}.t-brutal .hv:before{content:"";position:absolute;inset:16% 22%;background:#ff3b30;transform:rotate(-8deg)}.t-brutal .hv:after{content:"NEW";position:absolute;right:8px;bottom:6px;font:800 20px 'Syne',sans-serif;color:#ffe600}
+.t-brutal .row div{background:#fff;border:3px solid #0a0a0a;border-radius:0}
+/* 5 pastel */
+.t-pastel{background:linear-gradient(135deg,#fde8ef,#e9e4ff);color:#4a3a5c}.t-pastel nav b{font:700 16px 'Inter Tight',sans-serif;color:#b6619b}.t-pastel nav em{background:#fff;color:#b6619b}
+.t-pastel h4{font:400 40px/1.02 'Instrument Serif',serif}.t-pastel a{background:#b6619b;color:#fff}
+.t-pastel .hv{background:transparent}.t-pastel .hv:before{content:"";position:absolute;inset:8%;border-radius:42% 58% 63% 37%/41% 44% 56% 59%;background:linear-gradient(135deg,#ffc6d9,#c9b8ff);animation:tblob 7s ease-in-out infinite alternate}.t-pastel .hv:after{content:"";position:absolute;left:34%;top:30%;width:32%;height:40%;border-radius:50%;background:rgba(255,255,255,.7)}
+@keyframes tblob{to{border-radius:58% 42% 37% 63%/56% 59% 41% 44%;transform:rotate(8deg)}}
+.t-pastel .row div{background:rgba(255,255,255,.7);color:#b6619b}
+/* 6 corporate */
+.t-corp{background:#fff;color:#0f1f3d}.t-corp nav b{font:700 16px 'Inter Tight',sans-serif;color:#1747c7}.t-corp nav em{background:#1747c7;color:#fff;border-radius:8px}
+.t-corp h4{font:700 34px/1.05 'Inter Tight',sans-serif;letter-spacing:-.02em}.t-corp a{background:#1747c7;color:#fff;border-radius:8px}
+.t-corp .hv{background:#f2f5fb;border:1px solid #e1e7f3;display:flex;align-items:flex-end;gap:8px;padding:16px}
+.t-corp .hv b{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(#5b8cff,#1747c7)}
+.t-corp .row div{background:#f2f5fb;color:#1747c7;border:1px solid #e1e7f3}
+/* 7 organic */
+.t-organic{background:#eef0e4;color:#2f3b26}.t-organic nav b{font:400 20px 'Instrument Serif',serif;color:#4f6b3a}.t-organic nav em{background:#4f6b3a;color:#eef0e4}
+.t-organic h4{font:400 40px/1.02 'Instrument Serif',serif}.t-organic a{background:#4f6b3a;color:#eef0e4}
+.t-organic .hv{background:#d7dcc4;border-radius:200px 20px 200px 20px}.t-organic .hv:before,.t-organic .hv:after{content:"";position:absolute;width:44%;height:60%;left:28%;top:18%;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#8fae6b,#4f6b3a);transform:rotate(-20deg)}.t-organic .hv:after{left:36%;top:26%;transform:rotate(25deg);opacity:.75}
+.t-organic .row div{background:#e1e5d2;color:#4f6b3a}
+/* 8 retro */
+.t-retro{background:linear-gradient(180deg,#1b0638,#4a0d4f);color:#ffe6f5}.t-retro nav b{font:800 16px 'Syne',sans-serif;color:#ffcc33;font-style:italic}.t-retro nav em{background:#ff3e8a;color:#fff}
+.t-retro h4{font:800 40px/.95 'Syne',sans-serif;font-style:italic;text-transform:uppercase;background:linear-gradient(#fff,#ffcc33 50%,#ff3e8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.t-retro a{background:#ffcc33;color:#1b0638}
+.t-retro .hv{background:linear-gradient(transparent 62%,#ff3e8a 62% 66%,transparent 66% 72%,#ff3e8a 72% 75%,transparent 75% 82%,#ff3e8a 82% 84%,transparent 84%),radial-gradient(circle at 50% 62%,#ffcc33 0 34%,transparent 34.5%)}
+.t-retro .row div{background:rgba(255,62,138,.18);color:#ffcc33;border:1px solid rgba(255,204,51,.3)}
+/* 9 glass */
+.t-glass{background:radial-gradient(circle at 20% 20%,#6a5cff,transparent 45%),radial-gradient(circle at 85% 80%,#00c2ff,transparent 45%),#0d1030;color:#fff}.t-glass nav b{font:700 16px 'Inter Tight',sans-serif}.t-glass nav em{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3)}
+.t-glass h4{font:700 36px/1.02 'Inter Tight',sans-serif;letter-spacing:-.02em}.t-glass a{background:#fff;color:#0d1030}
+.t-glass .hv{background:transparent}.t-glass .hv b{position:absolute;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.t-glass .hv b:nth-child(1){inset:6% 18% 30% 4%}.t-glass .hv b:nth-child(2){inset:36% 2% 6% 30%;background:rgba(255,255,255,.18)}
+.t-glass .row div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22)}
+/* 10 arabic */
+.t-arab{background:radial-gradient(circle at 70% 20%,#16443a,#08201b 70%);color:#f3e6c4}.t-arab nav{flex-direction:row-reverse}.t-arab nav b{margin-right:0;margin-left:auto;font-size:18px;color:#d8b46a}.t-arab nav em{background:#d8b46a;color:#08201b}
+.t-arab .hero{direction:rtl;text-align:right}.t-arab h4{font-size:36px;line-height:1.25;color:#f3e6c4}.t-arab p{margin-left:auto}
+.t-arab a{background:linear-gradient(90deg,#f1d48c,#b8892e);color:#08201b}
+.t-arab .hv{background:repeating-conic-gradient(from 22.5deg,rgba(216,180,106,.22) 0 12.5%,transparent 0 25%),#0d2d26;border-radius:160px 160px 12px 12px;border:2px solid #d8b46a}
+.t-arab .row{direction:rtl}.t-arab .row div{background:rgba(216,180,106,.12);color:#d8b46a;border:1px solid rgba(216,180,106,.35)}
+@media(max-width:900px){.thview{height:360px}.tp h4{font-size:28px}.t-brutal h4{font-size:38px}.t-luxe h4{font-size:34px}.tp .hero{grid-template-columns:1fr .8fr}.tp nav span{display:none}.tp .row div{height:48px}}
+@media(max-width:420px){.thview{height:330px}.tp{padding:12px 14px;gap:10px}.tp h4{font-size:24px}.t-brutal h4{font-size:32px}.tp p{font-size:11px}.thb{padding:9px 10px;font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){.tp,.t-neon .hv:after,.t-pastel .hv:before{animation:none}}
 .lpage{display:none;position:relative;z-index:2;min-height:100vh;padding:110px clamp(18px,5vw,80px) 80px;background:rgba(11,6,6,.97)}
 body.lg .lpage{display:block}body.lg main,body.lg footer,body.lg .hint{display:none}
 .legal{display:none;max-width:760px}.legal.on{display:block}
@@ -486,8 +551,8 @@ footer .flinks{display:flex;gap:16px;flex-wrap:wrap}footer .flinks a{color:var(-
 .cur{display:flex;align-items:center;gap:8px;margin:-4px 0 14px}
 .cur select{font:500 11px 'JetBrains Mono',monospace;letter-spacing:.08em;color:var(--bone);background:#0e0808;border:1px solid var(--line);border-radius:99px;padding:7px 10px}
 .cur small{color:var(--mute);font-size:11.5px}
-@media (max-width:900px){.agrid,.fgrid{grid-template-columns:1fr;gap:30px}.avatar svg{max-width:180px}.pgrid4{grid-template-columns:1fr 1fr}.cform .row2{grid-template-columns:1fr}.band{padding:80px 20px}}
-@media (max-width:520px){.pgrid4{grid-template-columns:1fr}.wa span{display:none}.wa{padding:13px}}
+@media (max-width:900px){.agrid,.fgrid{grid-template-columns:1fr;gap:30px}.avatar svg{max-width:180px}.cform .row2{grid-template-columns:1fr}.band{padding:80px 20px}}
+@media (max-width:520px){.wa span{display:none}.wa{padding:13px}}
 @media (max-width:520px){.ig{right:76px;bottom:19px}}
 
 body.ar{font-family:'IBM Plex Sans Arabic','Inter Tight',sans-serif}
@@ -567,110 +632,110 @@ body.ar .bcmp th,body.ar .bcmp td{text-align:right}
 .qbtn.pay{border-color:transparent;color:var(--ink);background:linear-gradient(90deg,var(--g1),var(--g2))}
 .paynote{font-size:12.5px;color:var(--mute);margin-top:8px}.payf{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 8px}.payf input{min-width:0;font:400 14px 'Inter Tight',sans-serif;color:var(--bone);background:var(--in1);border:1px solid var(--line);border-radius:10px;padding:11px 12px;outline:none}.payf input:focus{border-color:var(--clay)}.payf button{grid-column:1/-1;border:0;border-radius:99px;padding:12px;font:600 14px 'Inter Tight',sans-serif;color:var(--ink);background:linear-gradient(90deg,var(--g1),var(--g2));cursor:pointer}.payf button:disabled{opacity:.6}.payalt{display:block}.payalt a{color:var(--bone)}@media (max-width:420px){.payf{grid-template-columns:1fr}}
 .ba{position:relative;margin:30px 0 26px;height:360px;border-radius:22px;overflow:hidden;border:1px solid var(--line);user-select:none;touch-action:pan-y;cursor:ew-resize}
-.ba-before,.ba-after{position:absolute;inset:0;padding:26px 30px;display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:auto 1fr;gap:12px}
-.ba-before{background:#eef0f3;color:#333;font-family:Arial,sans-serif}
-.ba-after{background:radial-gradient(70% 90% at 75% 50%,color-mix(in srgb,var(--g2) 35%,transparent),transparent 70%),var(--ink);color:var(--bone);clip-path:inset(0 0 0 var(--x))}
-.bnav,.anav{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:13px}
-.bnav b{font-size:15px;color:#2a5db0}.bnav span{color:#666}
-.bbody h3{font:bold 30px Arial,sans-serif;margin:30px 0 10px;color:#222}.bbody p{font-size:14px;color:#555;max-width:300px}
-.bbtn{display:inline-block;margin-top:16px;background:#2a5db0;color:#fff;padding:8px 14px;font-size:13px}
-.bimg{background:repeating-linear-gradient(45deg,#d6d9de 0 12px,#cfd3d8 12px 24px);border:1px solid #c5c9ce;margin-top:20px}
-.anav b{font:800 16px 'Syne',sans-serif;letter-spacing:.2em}.anav span{color:var(--mute);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-.abody small{font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--clay)}
-.abody h3{font:800 40px/1 'Syne',sans-serif;letter-spacing:-.03em;margin:22px 0 18px;text-transform:uppercase}.abody h3 em{font:italic 400 1.05em 'Instrument Serif',serif;text-transform:none;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
-.abtn{display:inline-block;font:600 13px 'Inter Tight',sans-serif;color:var(--ink);background:linear-gradient(90deg,var(--g1),var(--g2));padding:11px 16px;border-radius:99px}
-.aorb{position:relative;perspective:500px}.aorb i{position:absolute;left:50%;top:50%;border-radius:50%;transform-style:preserve-3d}
-.aorb i:nth-child(1){width:130px;height:130px;margin:-65px;background:radial-gradient(circle at 35% 30%,#fff,var(--g1) 30%,var(--g2) 60%,var(--ink));box-shadow:0 0 60px color-mix(in srgb,var(--g2) 60%,transparent)}
-.aorb i:nth-child(2),.aorb i:nth-child(3){width:220px;height:220px;margin:-110px;border:2px solid color-mix(in srgb,var(--g1) 70%,transparent);animation:spin 7s linear infinite}
-.aorb i:nth-child(3){width:180px;height:180px;margin:-90px;border-color:color-mix(in srgb,var(--g3) 70%,transparent);animation-name:spin2;animation-duration:10s}
-.ba-handle{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 16px rgba(255,255,255,.6)}
-.ba-handle span{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:18px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
-.ba-tag{position:absolute;top:14px;font:600 10.5px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:99px;background:rgba(0,0,0,.55);color:#fff}.ba-tag.l{left:14px}.ba-tag.r{right:14px}
-.fxgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .fxc{text-align:left;font:inherit;color:var(--bone);background:var(--in2);border:1px solid var(--line);border-radius:20px;padding:14px;cursor:pointer;transition:transform .25s,border-color .25s}
 .fxc:hover{transform:translateY(-4px);border-color:var(--clay)}
 .fxc b{display:block;font-size:16px;font-weight:600;margin:14px 2px 4px}.fxc span{display:block;color:var(--mute);font-size:13px;margin:0 2px 4px}
-.fxv{position:relative;height:150px;border-radius:14px;overflow:hidden;background:var(--ink);border:1px solid var(--line)}
-.v1 i{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--g1) 35%,var(--g2) 70%,var(--ink));box-shadow:0 0 40px var(--g2)}
-.v1 s{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--g1) 70%,transparent);transform:rotateX(70deg);animation:spin 6s linear infinite}.v1 s+s{width:96px;height:96px;margin:-48px;border-color:color-mix(in srgb,var(--g3) 70%,transparent);animation:spin2 9s linear infinite}
+
+
+
 .v2{display:flex;align-items:flex-start;gap:4px;padding:18px}.v2 i{flex:1;height:60%;border-radius:4px;background:linear-gradient(180deg,var(--g2),var(--g3));animation:drip 2.4s ease-in-out infinite}
 .v2 i:nth-child(2){animation-delay:.3s;background:linear-gradient(180deg,var(--g1),var(--g2))}.v2 i:nth-child(3){animation-delay:.6s}.v2 i:nth-child(4){animation-delay:.9s;background:linear-gradient(180deg,var(--g3),var(--g1))}.v2 i:nth-child(5){animation-delay:1.2s}
 @keyframes drip{50%{height:100%;filter:hue-rotate(30deg)}}
-.v3{background:radial-gradient(1.5px 1.5px at 20% 30%,var(--g1),transparent),radial-gradient(1.5px 1.5px at 60% 70%,var(--g2),transparent),radial-gradient(1.5px 1.5px at 80% 20%,var(--g3),transparent),radial-gradient(1.5px 1.5px at 40% 50%,#fff,transparent),var(--ink);background-size:23px 23px,31px 31px,17px 17px,41px 41px;animation:drift 8s linear infinite}
+
 @keyframes drift{to{background-position:23px 46px,-31px 31px,17px -34px,41px 0}}
-.v4{perspective:500px;display:grid;place-items:center}.v4 .base{position:absolute;bottom:34px;width:130px;height:10px;border-radius:3px;background:linear-gradient(#cfd2d8,#8d9098)}
-.v4 .lid{position:absolute;bottom:42px;width:122px;height:78px;border-radius:6px;background:linear-gradient(135deg,var(--g3),var(--g2));border:4px solid #1a1a1e;transform-origin:bottom;animation:lid 3.5s ease-in-out infinite}
+
+
 @keyframes lid{0%,100%{transform:rotateX(-80deg)}45%,70%{transform:rotateX(-8deg)}}
-.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+
 .post{display:block;text-decoration:none;color:var(--bone);background:var(--in2);border:1px solid var(--line);border-radius:20px;padding:22px;transition:border-color .25s,transform .25s}
 .post:hover{border-color:var(--clay);transform:translateY(-3px)}
 .post small{font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--clay)}.post b{display:block;font-size:19px;font-weight:600;margin:12px 0 8px;line-height:1.3}.post span{color:var(--mute);font-size:14px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.refer,.news{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--in2)}
-.refer h3,.news h3{font:800 28px/1.05 'Syne',sans-serif;letter-spacing:-.02em;margin-bottom:10px;text-transform:uppercase}.refer h3 em,.news h3 em{font:italic 400 1.05em 'Instrument Serif',serif;text-transform:none;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.refer p,.news p{color:var(--mute);font-size:14.5px}.refer .cta{margin-top:18px}
-.nrow{display:flex;gap:8px;margin-top:16px}.nrow input{flex:1;min-width:0;font:400 15px 'Inter Tight',sans-serif;color:var(--bone);background:var(--in1);border:1px solid var(--line);border-radius:99px;padding:12px 16px;outline:none}
-.nrow button{border:0;border-radius:99px;padding:0 18px;font:600 14px 'Inter Tight',sans-serif;color:var(--ink);background:linear-gradient(90deg,var(--g1),var(--g2));cursor:pointer}
-.nmsg{font-size:13px;margin-top:8px;min-height:16px;color:#5fd38d!important}
+.refer{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--in2)}
+.refer h3{font:800 28px/1.05 'Syne',sans-serif;letter-spacing:-.02em;margin-bottom:10px;text-transform:uppercase}.refer h3 em{font:italic 400 1.05em 'Instrument Serif',serif;text-transform:none;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.refer p{color:var(--mute);font-size:14.5px}.refer .cta{margin-top:18px}
+
+
+
 .brief .colors{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font:500 10px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .brief .colors input{width:44px;height:36px;padding:2px;border:1px solid var(--line);border-radius:8px;background:var(--in1);cursor:pointer}
 .brief .colors small{text-transform:none;letter-spacing:0;font:400 12px 'Inter Tight',sans-serif;width:100%}
 .legal[data-doc=brief]{max-width:820px}.post-page p{font-size:16.5px;line-height:1.7}.post-page .cta{margin-top:30px}
 .calmbtn{font:inherit;color:var(--mute);background:none;border:0;cursor:pointer;padding:0}
-body.calm .grain,body.calm .ring3,body.calm .v1 s,body.calm .v2 i,body.calm .v3,body.calm .v4 .lid,body.calm .aorb i,body.calm .orb .ring,body.calm .track,body.calm .refl,body.calm .hand,body.calm .steam{animation:none!important}
+body.calm .grain,body.calm .ring3,body.calm .v2 i,body.calm .track{animation:none!important}
 body.calm .rv{transition:none!important;opacity:1!important;transform:none!important}
-@media (max-width:900px){.fxgrid{grid-template-columns:1fr 1fr}.bgrid,.g2{grid-template-columns:1fr}.ba{height:300px}.ba-before,.ba-after{padding:18px;grid-template-columns:1fr}.bimg,.aorb{display:none}.abody h3{font-size:30px}.bbody h3{font-size:24px;margin-top:20px}}
-@media (max-width:520px){.fxgrid{grid-template-columns:1fr}}
-.ba-after{grid-template-columns:.9fr 1.1fr}.ba-after .aorb{order:-1}.ba-after .abody{text-align:left}
+@media (max-width:900px){.g2{grid-template-columns:1fr}.ba{height:300px}}
+
+
 .ba{height:420px}
-.ba-before{grid-template-columns:1.15fr .85fr}
-.bnav span{font-size:11px;color:#2a5db0;text-decoration:underline}
-.bbody h3{font-size:26px}.bbody p{font-size:12.5px;line-height:1.5}.bsmall{margin-top:12px;font-size:11px!important;color:#999!important}
-.bimg{display:grid;place-items:center;color:#9aa0a8;font:italic 12px Arial,sans-serif}
-.anav{gap:14px}.anav span{flex:1;text-align:right}.anav em{font-style:normal;font:600 11px 'Inter Tight',sans-serif;color:var(--ink);background:linear-gradient(90deg,var(--g1),var(--g2));padding:6px 11px;border-radius:99px}
-.atrust{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.atrust span{font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.06em;border:1px solid var(--line);border-radius:99px;padding:5px 9px;color:var(--bone)}
+
+
+
+
+
+
 .pin{position:absolute;z-index:3;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;display:grid;place-items:center;font:700 11.5px 'Inter Tight',sans-serif;font-style:normal;color:#fff;background:#e5484d;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.35);cursor:pointer}
 .pin.a{background:#22a35a}
 .pin.on{transform:scale(1.25)}
 .pintip{position:absolute;z-index:5;max-width:260px;font:500 13px/1.45 'Inter Tight',sans-serif;color:#111;background:#fff;border-radius:12px;padding:10px 12px;box-shadow:0 12px 30px rgba(0,0,0,.4);pointer-events:none}
 .pintip b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
 .pintip.bad b{color:#d33}.pintip.good b{color:#1b8a4b}
-.bacmp{margin:6px 0 26px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--in2)}
-.bah,.bar{display:grid;grid-template-columns:180px 1fr 1fr;gap:14px;padding:12px 18px;align-items:center}
-.bah{font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);border-bottom:1px solid var(--line)}
+
+.bar{display:grid;grid-template-columns:180px 1fr 1fr;gap:14px;padding:12px 18px;align-items:center}
+
 .bar{border-bottom:1px solid var(--line);font-size:14px;transition:background .2s}.bar:last-child{border-bottom:0}
 .bar b{display:flex;align-items:center;gap:10px;font-weight:600}.bar b i{width:22px;height:22px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 11px 'Inter Tight',sans-serif;font-style:normal;color:var(--ink);background:linear-gradient(135deg,var(--g1),var(--g2))}
 .bar span:nth-child(2){color:var(--mute)}.bar span:nth-child(2)::before{content:"✕ ";color:#e5484d;font-weight:700}
 .bar span:nth-child(3)::before{content:"✓ ";color:#22a35a;font-weight:700}
 .bar.on{background:color-mix(in srgb,var(--g2) 10%,transparent)}
-@media (max-width:900px){.ba{height:400px}.bah{display:none}.bar{grid-template-columns:1fr;gap:4px;padding:12px 16px}.ba-before,.ba-after{grid-template-columns:1fr}.anav span,.bnav span{display:none}.aorb{display:none}.atrust{margin-top:10px}}
+@media (max-width:900px){.ba{height:400px}.bar{grid-template-columns:1fr;gap:4px;padding:12px 16px}}
 /* ---- performance: compositor-only animations, skip offscreen work ---- */
 .band{content-visibility:auto;contain-intrinsic-size:auto 900px}
 .v2 i{height:100%!important;transform-origin:top;transform:scaleY(.6);animation:drip2 2.4s ease-in-out infinite!important;filter:none!important;will-change:transform}
 @keyframes drip2{50%{transform:scaleY(1)}}
-.v3{background:var(--ink)!important;animation:none!important;overflow:hidden}
-.v3::before{content:"";position:absolute;inset:-60% -10%;background:radial-gradient(1.5px 1.5px at 20% 30%,var(--g1),transparent),radial-gradient(1.5px 1.5px at 60% 70%,var(--g2),transparent),radial-gradient(1.5px 1.5px at 80% 20%,var(--g3),transparent),radial-gradient(1.5px 1.5px at 40% 50%,#fff,transparent);background-size:23px 23px,31px 31px,17px 17px,41px 41px;animation:drift2 9s linear infinite;will-change:transform}
+
+
 @keyframes drift2{to{transform:translate3d(0,-40%,0)}}
-.v1 i,.aorb i:nth-child(1){box-shadow:none!important}
-.v1 i::after,.aorb i:nth-child(1)::after{content:"";position:absolute;inset:-35%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--g2) 45%,transparent),transparent)}
-.v1 s,.aorb i:nth-child(2),.aorb i:nth-child(3),.v4 .lid,.orb .ring,.ring3{will-change:transform}
+
+
+.ring3{will-change:transform}
 .paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
-.ba-after{will-change:clip-path}
+
 .fxc:hover,.post:hover{transform:none}
 .botbtn,.wa,.cta{box-shadow:none}
-.ba-before,.ba-after{isolation:isolate}.ba-after{z-index:1}.ba-handle,.ba-tag,.pintip{z-index:4}
-.bnav{grid-row:1;grid-column:1/-1}.bbody{grid-row:2;grid-column:1}.bimg{grid-row:2;grid-column:2;min-height:220px;margin-top:0;align-self:center}
-.anav{grid-row:1;grid-column:1/-1}.aorb{grid-row:2;grid-column:1;order:0;min-height:220px}.abody{grid-row:2;grid-column:2;align-self:center}
-.abody h3{margin:14px 0 14px}
-@media (max-width:900px){.bimg{display:none}.bbody,.abody{grid-column:1}.pin[data-p="3"]{display:none}}
+.pintip{z-index:4}
+
+
+
+@media (max-width:900px){.pin[data-p="3"]{display:none}}
 .bar span{font:400 14px/1.45 'Inter Tight',sans-serif;letter-spacing:0;text-transform:none}
 .qfor{display:grid;grid-template-columns:1fr 1fr;gap:8px}.qfor input{min-width:0;font:400 13px 'Inter Tight',sans-serif;color:var(--bone);background:var(--in1);border:1px solid var(--line);border-radius:10px;padding:10px 12px;outline:none}.qfor input:focus{border-color:var(--clay)}
 /*mpCharge*/
 body.chg main *,body.chg footer,body.chg .nav,body.chg .wa,body.chg .botbtn,body.chg .bot{transition:opacity .4s ease,background-color .4s,border-color .4s!important}
 body.charging main :not(:has(#hold)):not(#hold):not(#hold *),body.charging footer,body.charging .nav,body.charging .wa,body.charging .botbtn,body.charging .bot{opacity:0!important;pointer-events:none!important}
 body.charging main :has(#hold){background:transparent!important;border-color:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-/*mpFit*/.g2>*{min-width:0}.refer,.news{max-width:100%;box-sizing:border-box}@media (max-width:520px){.refer h3,.news h3{font-size:24px}.nrow button{padding:0 14px}}
-/*mpNav*/.nav{background:rgba(11,6,6,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+/*mpFit*/.g2>*{min-width:0}.refer{max-width:100%;box-sizing:border-box}@media (max-width:520px){.refer h3{font-size:24px}}
+/*mpNav*/.nav{background:rgba(11,6,6,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}@media (pointer:coarse){*{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.nav{background:rgba(11,6,6,.97)}}
 body.charging #hold{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 10px 40px rgba(0,0,0,.5)}
 </style>
 <script type="importmap">
@@ -789,13 +854,18 @@ body.charging #hold{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 10px 40px rgba(
         <div class="chips"><span>Melting trails</span><span>Glass &amp; metal</span><span>Scroll-driven story</span><span>Melting screens</span><span>Glitch effects</span><span>Interactive sound</span></div>
         <div class="tryit"><button class="hold" id="hold" aria-label="Hold to charge the core"><span id="holdTxt">Hold</span></button><p><b>Try it.</b> Press and hold — the core charges and the screens melt. Let go at full power to blast it apart.</p></div>
       </article>
-      <div class="concepts rv d3">
-        <p class="cnote"><b>Concept designs</b> — examples of what I can build for you. Not client work.</p>
-        <div class="cgrid">
-          <div class="cc cafe"><div class="cm"><i></i><b>Ember &amp; Bean</b><span>Slow coffee, warm rooms.</span><u></u><u class="s"></u></div><small>Concept · Restaurant / Café</small></div>
-          <div class="cc launch"><div class="cm"><i></i><b>NOVA PODS</b><span>Launching in 12 : 08 : 44</span><em>Join the waitlist</em></div><small>Concept · Product Launch</small></div>
-          <div class="cc shop"><div class="cm"><b>KAI THREADS</b><div class="pp3"><s></s><s></s><s></s></div><em>Shop the drop →</em></div><small>Concept · Online Store</small></div>
-          <div class="cc prod"><div class="cm"><div class="ring3"></div><b>AERO ONE</b><span>Explore in 3D</span></div><small>Concept · 3D Product</small></div>
+      <div class="themes rv d3" id="themes">
+        <div class="thhead">
+          <div class="cta ghost thpill" role="heading" aria-level="3"><span class="thic">🎨</span> Pick a style for your website</div>
+          <p class="thsub">Hover or tap any theme below to see a live example. Every site is designed from scratch around your brand.</p>
+        </div>
+        <div class="thwrap">
+          <div class="thlist" role="tablist" aria-label="Website themes" id="thList"></div>
+          <div class="thstage">
+            <div class="thbar"><i></i><i></i><i></i><span id="thUrl">yourbrand.com</span></div>
+            <div class="thview" id="thView" aria-live="polite"></div>
+          </div>
+          <a class="cta thgo" id="thGo" href="#pricing-website">Build my website in this style <span>→</span></a>
         </div>
       </div>
       <div class="card next rv d3">
@@ -832,15 +902,6 @@ body.charging #hold{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 10px 40px rgba(
   
 
   <section class="world" id="worldwide">
-    <div class="wgrid">
-      <div class="wtext">
-        <p class="eyebrow rv">Worldwide</p>
-        <h2 class="rv d1">Clients<br><em>worldwide.</em></h2>
-        <p class="lede rv d2">Remote-first and ready for any time zone. From London to New York to the Gulf — your site can be designed, built and launched from wherever you are.</p>
-        <ul class="dests rv d3" id="dests"></ul>
-      </div>
-      <div class="gwrap rv d1"><canvas id="globe" aria-label="Rotating globe with planes flying to London, New York, Cairo, Riyadh and Dubai"></canvas></div>
-    </div>
     <div class="revhead">
       <p class="eyebrow rv">Reviews</p>
       <h2 class="rv d1">Kind words <em>from clients.</em></h2>
@@ -1105,47 +1166,7 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
 })();
 </script>
 
-<script>
-(function(){
-  if(!document.getElementById('stage')) return;
-  const stage=document.getElementById('stage'), tty=document.getElementById('tty'), br=document.getElementById('browser'), url=document.getElementById('url'), ph=[...document.querySelectorAll('#phases span')];
-  const L=[
-    ['◆ ','Meltpoint Studio','c',0,1],
-    ['> ','brief: 3D site for Aurora Studio','',0],
-    ['> ','mood: bold, glowing, premium','',0],
-    ['● ','layout + typography','',1,0,1],
-    ['● ','hero + motion design','',1,0,2],
-    ['● ','3D scene · lighting','',1,0,3],
-    ['✓ ','quality check passed','g',1,0,4],
-    ['▲ ','launched → aurora-studio.live','g',2,0,5],
-  ];
-  const wait=ms=>new Promise(r=>setTimeout(r,ms));
-  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-  let out='';
-  const render=(cur)=>{tty.innerHTML=out+(cur||'')+'<span class="cur"></span>'};
-  const setPhase=p=>ph.forEach(s=>s.classList.toggle('on',+s.dataset.p===p));
-  async function loop(){
-    for(;;){
-      out=''; br.className='browser'; stage.classList.remove('gen'); url.textContent='preview · aurora-studio'; render(); setPhase(0);
-      await wait(700);
-      for(const [pre,txt,cls,phase,instant,step] of L){
-        setPhase(phase); if(phase>=1) stage.classList.add('gen'); stage.classList.remove('idle');
-        const head='<span class="'+(pre.trim()==='>'||pre.trim()==='$'?'c':cls||'m')+'">'+esc(pre)+'</span>';
-        if(instant){ out+='<span class="'+cls+'">'+esc(txt)+'</span>\n'; render(); await wait(450); continue; }
-        let s=''; for(const ch of txt){ s+=ch; render(head+'<span class="'+cls+'">'+esc(s)+'</span>'); await wait(phase===0?38:18); }
-        out+=head+'<span class="'+cls+'">'+esc(txt)+'</span>\n'; render();
-        if(step){ br.classList.add('s'+Math.min(step,3)); if(step>=3){br.classList.add('s3');} if(step===4){br.classList.add('done');} if(step===5){br.classList.add('s5'); url.textContent='aurora-studio.live'; stage.classList.remove('gen');} }
-        await wait(step?650:420);
-      }
-      stage.classList.add('idle');
-      await wait(4200);
-    }
-  }
-  let started=false;
-  const go=()=>{ if(!started){ started=true; loop(); } };
-  if('IntersectionObserver' in window){ new IntersectionObserver((es,o)=>{ if(es.some(e=>e.isIntersecting)){ go(); o.disconnect(); } },{threshold:.2}).observe(stage); } else go();
-})();
-</script>
+
 
 <script>
 (function(){
@@ -1244,6 +1265,8 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
     const fill=$('tlfill'), pts=$('tlpts'); fill.style.transition='none'; fill.style.width='0'; void fill.offsetWidth; fill.style.transition=''; fill.style.width='100%';
     pts.innerHTML=s.steps.map(([d,l],i)=>{const x=(d-1)/(s.days-1)*100; return `<div class="tlp" style="left:${x}%;animation-delay:${.15+i*.22}s"><i></i><small>Day ${d}</small><span>${l}</span></div>`}).join('');
   }
+  function STY(){ if(window.mpStyle) return window.mpStyle; try{ return sessionStorage.getItem('mpStyle')||''; }catch(_){ return ''; } }
+  addEventListener('mpstyle',()=>{ if(mode!=='auto') render(false); });
   function render(tlAnim){
     if(mode==='auto') return renderAuto(tlAnim);
     const s=SPEEDS.find(x=>x.id===speed);
@@ -1255,11 +1278,11 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
     const base=round50(t.price*s.mult), rush=base-t.price;
     const extras=[...adds].map(id=>ADDS.find(a=>a.id===id));
     let total=base+extras.reduce((n,a)=>n+a.price,0); const pc=promo?((window.SITE.promoCodes||{})[promo]||0):0; const disc=pc?Math.round(total*pc/100/10)*10:0; total-=disc;
-    $('lines').innerHTML=sel.map(x=>`<li><span>${x.name}</span>${money(x.price)}</li>`).join('')+`<li><span>Timeline · ${s.label}</span>${rush?'+'+money(rush):'Included'}</li>`+extras.map(a=>`<li><span>${a.name}</span>+${money(a.price)}</li>`).join('')+(disc?`<li class="disc"><span>Code ${promo} (−${pc}%)</span>−${money(disc)}</li>`:'');
+    $('lines').innerHTML=sel.map(x=>`<li><span>${x.name}</span>${money(x.price)}</li>`).join('')+`<li><span>Timeline · ${s.label}</span>${rush?'+'+money(rush):'Included'}</li>`+extras.map(a=>`<li><span>${a.name}</span>+${money(a.price)}</li>`).join('')+(disc?`<li class="disc"><span>Code ${promo} (−${pc}%)</span>−${money(disc)}</li>`:'')+`<li><span>Style · ${STY()?STY():'Custom to your brand'} <a href="#themes" class="stchg">${STY()?'change':'pick one'}</a></span>Included</li>`;
     animateTo(conv(total)); document.querySelector('.total span').textContent=SYM[cur].trim(); document.querySelector('.total small').textContent=cur; $('dep').textContent=money(Math.round(total/2)); $('dep2').textContent=money(total-Math.round(total/2));
     const site=mode==='up'?`• Upgrade my site: ${$('upUrl').value.trim()||'(add your URL)'} — built with ${$('upPlat').value}\n`:'';
-    $('reqTxt').textContent=`Hi Meltpoint Studio! I'd like:\n${site}${sel.map(x=>'• '+x.name).join('\n')}\n• Timeline: ${s.label} (${s.days} days)\n${extras.map(a=>'• + '+a.name).join('\n')}${extras.length?'\n':''}${disc?`Promo ${promo}: −${money(disc)}\n`:''}Total: ${money(total)} ${cur}`;
-    window.mpState={days:s.days,steps:s.steps,lines:sel.map(x=>({name:x.name,price:x.price,desc:x.desc})).concat(rush?[{name:'Faster delivery · '+s.label,price:rush,desc:s.note+' — '+s.days+' days to launch'}]:[]).concat(extras.map(a=>({name:a.name,price:a.price,desc:a.desc}))),total,deposit:Math.round(total/2),cur,money,promo,disc,speed:s.label,items:sel.map(x=>[x.name,x.price]).concat(rush?[['Timeline · '+s.label,rush]]:[]).concat(extras.map(a=>[a.name,a.price])),summary:sel.map(x=>x.name).join(' + ')+' · '+s.label+(extras.length?' · +'+extras.map(a=>a.name).join(', '):'')};
+    $('reqTxt').textContent=`Hi Meltpoint Studio! I'd like:\n${site}${sel.map(x=>'• '+x.name).join('\n')}\n• Timeline: ${s.label} (${s.days} days)\n• Style: ${STY()||'Custom to your brand'}\n${extras.map(a=>'• + '+a.name).join('\n')}${extras.length?'\n':''}${disc?`Promo ${promo}: −${money(disc)}\n`:''}Total: ${money(total)} ${cur}`;
+    window.mpState={days:s.days,steps:s.steps,lines:sel.map(x=>({name:x.name,price:x.price,desc:x.desc})).concat(rush?[{name:'Faster delivery · '+s.label,price:rush,desc:s.note+' — '+s.days+' days to launch'}]:[]).concat(extras.map(a=>({name:a.name,price:a.price,desc:a.desc}))),total,deposit:Math.round(total/2),cur,money,promo,disc,speed:s.label,items:sel.map(x=>[x.name,x.price]).concat(rush?[['Timeline · '+s.label,rush]]:[]).concat(extras.map(a=>[a.name,a.price])),summary:sel.map(x=>x.name).join(' + ')+' · '+s.label+(extras.length?' · +'+extras.map(a=>a.name).join(', '):'')+' · Style: '+(STY()||'Custom'),style:STY()||'Custom to your brand'};
     if(tlAnim!==false) timeline(s);
   }
   function renderAuto(tlAnim){
@@ -1283,7 +1306,7 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
     if(url){ const a=document.createElement('a'); a.href=url; a.target='_blank'; a.rel='noopener'; document.body.appendChild(a); a.click(); a.remove(); n.hidden=false; n.textContent=`Deposit: $${st.deposit.toLocaleString('en-US')} USD. Please include your name in the payment note.`; }
     else if(S.payVia==='wise'){ const u=new URLSearchParams({t:st.total,i:st.lines.map(x=>x.name).join('|'),tl:st.days+' days',c:(typeof cur!=='undefined'&&['USD','GBP','EUR'].includes(cur))?cur:'USD'});
       if(mode==='auto'){ u.set('i',st.lines.map(x=>x.name).concat(['Then '+money(st.monthly)+'/month care from launch']).join('|')); u.set('tl',st.speed); }
-      else { u.set('m',mode); if(mode==='new') u.set('ty',type); else u.set('up',[...ups].join(',')); u.set('sp',speed); if(adds.size) u.set('ad',[...adds].join(',')); if(promo) u.set('pr',promo); }
+      else { u.set('m',mode); if(mode==='new') u.set('ty',type); else u.set('up',[...ups].join(',')); u.set('sp',speed); if(adds.size) u.set('ad',[...adds].join(',')); if(promo) u.set('pr',promo); if(st.style) u.set('st',st.style); }
       location.href='pay.html?'+u.toString(); }
     else { n.hidden=false; n.textContent='Online deposits open soon. Request this package and you\'ll receive a secure payment link.'; } };
   $('pdfBtn').onclick=()=>{ const b=$('pdfBtn'); b.textContent='Preparing…';
@@ -1319,6 +1342,7 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
       doc.setFont('helvetica','bold'); doc.setFontSize(9); doc.setTextColor(120,120,120); doc.text('ITEM',M,y); doc.text('PRICE (USD)',W-M,y,{align:'right'}); y+=16;
       (st.lines||[]).forEach(it=>{ doc.setFont('helvetica','bold'); doc.setFontSize(10.5); doc.setTextColor(25,25,25); doc.text(it.name,M,y); doc.text(usd(it.price),W-M,y,{align:'right'});
         if(it.desc){ y+=13; doc.setFont('helvetica','normal'); doc.setFontSize(8.5); doc.setTextColor(120,120,120); doc.text(it.desc,M,y,{maxWidth:380}); } y+=20; doc.setDrawColor(240,240,240); doc.line(M,y-10,W-M,y-10); });
+      if(st.style){ doc.setFont('helvetica','bold'); doc.setFontSize(10.5); doc.setTextColor(25,25,25); doc.text('Design style: '+st.style,M,y); doc.text('Included',W-M,y,{align:'right'}); y+=20; doc.setDrawColor(240,240,240); doc.line(M,y-10,W-M,y-10); }
       if(st.disc){ doc.setFont('helvetica','bold'); doc.setFontSize(10.5); doc.setTextColor(30,140,80); doc.text('Promo code '+st.promo,M,y); doc.text('-'+usd(st.disc),W-M,y,{align:'right'}); y+=22; }
       doc.setFillColor(247,247,248); doc.roundedRect(M,y-6,W-2*M,40,6,6,'F'); doc.setFont('helvetica','bold'); doc.setFontSize(15); doc.setTextColor(25,25,25); doc.text('Total',M+14,y+19); doc.text(usd(st.total)+' USD',W-M-14,y+19,{align:'right'});
       y+=46; if(st.cur&&st.cur!=='USD'){ doc.setFont('helvetica','normal'); doc.setFontSize(8.5); doc.setTextColor(120,120,120); doc.text('Approx. '+st.money(st.total)+' '+st.cur+' at current rates — invoiced in USD.',M,y); y+=14; }
@@ -1375,17 +1399,7 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
 
 <script>
 (function(){
-  const LAND=[-540,-677,-520,-728,-520,-695,-500,-742,-500,-711,-480,-724,-480,-694,-480,-664,-460,-735,-460,-706,-460,-677,-460,1684,-440,-716,-440,-688,-440,-660,-440,1703,-420,-723,-420,-697,-420,-670,-420,1456,-420,1483,-420,1726,-400,-730,-400,-703,-400,-677,-400,-651,-400,-625,-400,1751,-380,-734,-380,-709,-380,-683,-380,-658,-380,-633,-380,-607,-380,-582,-380,1423,-380,1474,-380,1753,-380,1779,-360,-712,-360,-688,-360,-663,-360,-638,-360,-613,-360,-589,-360,1414,-360,1438,-360,1463,-360,1488,-340,-714,-340,-690,-340,-666,-340,-642,-340,-618,-340,-594,-340,-570,-340,-546,-340,202,-340,1167,-340,1191,-340,1360,-340,1384,-340,1409,-340,1433,-340,1457,-340,1481,-340,1505,-320,-692,-320,-668,-320,-644,-320,-621,-320,-597,-320,-574,-320,-550,-320,-526,-320,205,-320,228,-320,252,-320,275,-320,1172,-320,1195,-320,1219,-320,1242,-320,1266,-320,1337,-320,1360,-320,1384,-320,1407,-320,1431,-320,1455,-320,1478,-320,1502,-320,1525,-300,-691,-300,-668,-300,-645,-300,-622,-300,-599,-300,-576,-300,-553,-300,-530,-300,-507,-300,186,-300,209,-300,232,-300,255,-300,278,-300,302,-300,1156,-300,1179,-300,1202,-300,1225,-300,1248,-300,1272,-300,1295,-300,1318,-300,1341,-300,1364,-300,1387,-300,1410,-300,1433,-300,1456,-300,1479,-300,1502,-300,1526,-280,-690,-280,-667,-280,-645,-280,-622,-280,-599,-280,-577,-280,-554,-280,-532,-280,-509,-280,171,-280,193,-280,216,-280,239,-280,261,-280,284,-280,307,-280,1145,-280,1167,-280,1190,-280,1213,-280,1235,-280,1258,-280,1281,-280,1303,-280,1326,-280,1349,-280,1371,-280,1394,-280,1416,-280,1439,-280,1462,-280,1484,-280,1507,-280,1530,-260,-687,-260,-665,-260,-643,-260,-621,-260,-598,-260,-576,-260,-554,-260,-532,-260,-509,-260,-487,-260,158,-260,180,-260,203,-260,225,-260,247,-260,269,-260,292,-260,314,-260,1137,-260,1160,-260,1182,-260,1204,-260,1226,-260,1249,-260,1271,-260,1293,-260,1315,-260,1338,-260,1360,-260,1382,-260,1404,-260,1427,-260,1449,-260,1471,-260,1493,-260,1516,-240,-683,-240,-662,-240,-640,-240,-618,-240,-596,-240,-574,-240,-552,-240,-530,-240,-508,-240,-486,-240,-465,-240,148,-240,170,-240,192,-240,214,-240,236,-240,258,-240,280,-240,302,-240,324,-240,345,-240,455,-240,1156,-240,1177,-240,1199,-240,1221,-240,1243,-240,1265,-240,1287,-240,1309,-240,1331,-240,1353,-240,1374,-240,1396,-240,1418,-240,1440,-240,1462,-240,1484,-240,1506,-220,-700,-220,-678,-220,-657,-220,-635,-220,-614,-220,-592,-220,-570,-220,-549,-220,-527,-220,-506,-220,-484,-220,-463,-220,-441,-220,-419,-220,163,-220,185,-220,206,-220,228,-220,249,-220,271,-220,292,-220,314,-220,335,-220,443,-220,465,-220,1155,-220,1177,-220,1198,-220,1220,-220,1241,-220,1263,-220,1285,-220,1306,-220,1328,-220,1349,-220,1371,-220,1392,-220,1414,-220,1436,-220,1457,-220,1479,-200,-693,-200,-672,-200,-651,-200,-629,-200,-608,-200,-587,-200,-566,-200,-544,-200,-523,-200,-502,-200,-480,-200,-459,-200,-438,-200,-417,-200,137,-200,158,-200,179,-200,201,-200,222,-200,243,-200,265,-200,286,-200,307,-200,328,-200,456,-200,477,-200,1201,-200,1222,-200,1244,-200,1265,-200,1286,-200,1307,-200,1329,-200,1350,-200,1371,-200,1393,-200,1414,-200,1435,-200,1456,-200,1478,-180,-706,-180,-685,-180,-664,-180,-643,-180,-622,-180,-601,-180,-580,-180,-559,-180,-538,-180,-517,-180,-496,-180,-475,-180,-454,-180,-433,-180,-412,-180,135,-180,156,-180,177,-180,198,-180,219,-180,240,-180,261,-180,282,-180,303,-180,324,-180,345,-180,366,-180,450,-180,471,-180,492,-180,1228,-180,1249,-180,1270,-180,1291,-180,1312,-180,1333,-180,1354,-180,1375,-180,1396,-180,1417,-180,1439,-180,1460,-180,1775,-160,-739,-160,-718,-160,-697,-160,-676,-160,-656,-160,-635,-160,-614,-160,-593,-160,-572,-160,-552,-160,-531,-160,-510,-160,-489,-160,-468,-160,-448,-160,-427,-160,-406,-160,135,-160,156,-160,177,-160,197,-160,218,-160,239,-160,260,-160,281,-160,301,-160,322,-160,343,-160,364,-160,385,-160,468,-160,489,-160,1258,-160,1279,-160,1300,-160,1321,-160,1342,-160,1363,-160,1425,-160,1446,-140,-749,-140,-728,-140,-708,-140,-687,-140,-666,-140,-646,-140,-625,-140,-604,-140,-584,-140,-563,-140,-543,-140,-522,-140,-501,-140,-481,-140,-460,-140,-440,-140,-419,-140,-398,-140,138,-140,158,-140,179,-140,199,-140,220,-140,241,-140,261,-140,282,-140,302,-140,323,-140,344,-140,364,-140,385,-140,406,-140,488,-140,1271,-140,1312,-140,1333,-140,1354,-140,1436,-120,-757,-120,-737,-120,-716,-120,-696,-120,-675,-120,-655,-120,-635,-120,-614,-120,-594,-120,-573,-120,-553,-120,-532,-120,-512,-120,-491,-120,-471,-120,-451,-120,-430,-120,-410,-120,-389,-120,142,-120,163,-120,183,-120,204,-120,224,-120,245,-120,265,-120,286,-120,306,-120,326,-120,347,-120,367,-120,388,-120,1328,-120,1431,-100,-764,-100,-744,-100,-724,-100,-703,-100,-683,-100,-663,-100,-642,-100,-622,-100,-602,-100,-581,-100,-561,-100,-541,-100,-521,-100,-500,-100,-480,-100,-460,-100,-439,-100,-419,-100,-399,-100,-378,-100,150,-100,170,-100,190,-100,211,-100,231,-100,251,-100,271,-100,292,-100,312,-100,332,-100,353,-100,373,-100,393,-100,1206,-100,1490,-80,-790,-80,-770,-80,-750,-80,-730,-80,-709,-80,-689,-80,-669,-80,-649,-80,-629,-80,-608,-80,-588,-80,-568,-80,-548,-80,-528,-80,-507,-80,-487,-80,-467,-80,-447,-80,-427,-80,-406,-80,-386,-80,-366,-80,139,-80,159,-80,179,-80,199,-80,220,-80,240,-80,260,-80,280,-80,300,-80,321,-80,341,-80,361,-80,381,-80,1108,-80,1128,-80,1149,-80,1391,-80,1411,-80,1431,-80,1472,-80,1593,-60,-794,-60,-774,-60,-754,-60,-734,-60,-714,-60,-694,-60,-674,-60,-654,-60,-634,-60,-614,-60,-593,-60,-573,-60,-553,-60,-533,-60,-513,-60,-493,-60,-473,-60,-453,-60,-433,-60,-412,-60,-392,-60,-372,-60,-352,-60,131,-60,151,-60,171,-60,191,-60,211,-60,231,-60,251,-60,271,-60,291,-60,312,-60,332,-60,352,-60,372,-60,1398,-60,1418,-60,1438,-60,1458,-60,1498,-40,-798,-40,-778,-40,-757,-40,-737,-40,-717,-40,-697,-40,-677,-40,-657,-40,-637,-40,-617,-40,-597,-40,-577,-40,-557,-40,-537,-40,-517,-40,-497,-40,-477,-40,-457,-40,-437,-40,-417,-40,-397,-40,125,-40,145,-40,165,-40,185,-40,205,-40,225,-40,245,-40,265,-40,285,-40,305,-40,325,-40,345,-40,365,-40,385,-40,1027,-40,1047,-40,1348,-40,1368,-40,1388,-40,1408,-40,1428,-40,1528,-20,-799,-20,-779,-20,-759,-20,-739,-20,-719,-20,-699,-20,-679,-20,-659,-20,-639,-20,-619,-20,-599,-20,-579,-20,-559,-20,-539,-20,-519,-20,-499,-20,-479,-20,-459,-20,101,-20,121,-20,141,-20,161,-20,181,-20,201,-20,221,-20,241,-20,261,-20,281,-20,301,-20,321,-20,341,-20,361,-20,381,-20,401,-20,1022,-20,1042,-20,1102,-20,1122,-20,1142,-20,1162,-20,1202,-20,1322,-20,1342,-20,1382,0,-800,0,-780,0,-760,0,-740,0,-720,0,-700,0,-680,0,-660,0,-640,0,-620,0,-600,0,-580,0,-560,0,-540,0,-520,0,100,0,120,0,140,0,160,0,180,0,200,0,220,0,240,0,260,0,280,0,300,0,320,0,340,0,360,0,380,0,400,0,420,0,1000,0,1020,0,1100,0,1120,0,1140,0,1160,0,1200,0,1280,20,-779,20,-759,20,-739,20,-719,20,-699,20,-679,20,-659,20,-639,20,-619,20,-599,20,-579,20,-559,20,-539,20,-519,20,101,20,121,20,141,20,161,20,181,20,201,20,221,20,241,20,261,20,281,20,301,20,321,20,341,20,361,20,381,20,401,20,421,20,441,20,1002,20,1122,20,1142,20,1162,40,-757,40,-737,40,-717,40,-697,40,-677,40,-657,40,-637,40,-617,40,-597,40,-577,40,-557,40,-537,40,-517,40,105,40,125,40,145,40,165,40,185,40,205,40,225,40,245,40,265,40,285,40,305,40,325,40,345,40,365,40,385,40,405,40,425,40,445,40,466,40,967,40,1027,40,1147,40,1167,60,-754,60,-734,60,-714,60,-694,60,-674,60,-654,60,-634,60,-614,60,-593,60,-573,60,-553,60,-91,60,-71,60,-50,60,-30,60,-10,60,10,60,50,60,70,60,90,60,110,60,131,60,151,60,171,60,191,60,211,60,231,60,251,60,271,60,291,60,312,60,332,60,352,60,372,60,392,60,412,60,432,60,452,60,472,60,1015,60,1176,80,-810,80,-770,80,-750,80,-730,80,-709,80,-689,80,-669,80,-649,80,-629,80,-608,80,-124,80,-103,80,-83,80,-63,80,-43,80,-23,80,-3,80,18,80,38,80,58,80,78,80,98,80,119,80,139,80,159,80,179,80,199,80,220,80,240,80,260,80,280,80,300,80,321,80,341,80,361,80,381,80,401,80,422,80,442,80,462,80,482,80,805,80,1229,80,1250,100,-845,100,-744,100,-724,100,-703,100,-683,100,-663,100,-642,100,-135,100,-114,100,-94,100,-74,100,-53,100,-33,100,-13,100,7,100,28,100,48,100,68,100,89,100,109,100,129,100,150,100,170,100,190,100,211,100,231,100,251,100,271,100,292,100,312,100,332,100,353,100,373,100,393,100,414,100,434,100,454,100,475,100,495,100,779,100,1064,120,-859,120,-839,120,-716,120,-144,120,-123,120,-103,120,-82,120,-62,120,-42,120,-21,120,-1,120,20,120,40,120,61,120,81,120,102,120,122,120,142,120,163,120,183,120,204,120,224,120,245,120,265,120,286,120,306,120,326,120,347,120,367,120,388,120,408,120,429,120,510,120,756,120,776,120,797,120,1042,120,1063,120,1083,140,-914,140,-893,140,-872,140,-852,140,-151,140,-130,140,-110,140,-89,140,-69,140,-48,140,-27,140,-7,140,14,140,34,140,55,140,76,140,96,140,117,140,138,140,158,140,179,140,199,140,220,140,241,140,261,140,282,140,302,140,323,140,344,140,364,140,385,140,406,140,447,140,467,140,756,140,777,140,797,140,983,140,1003,140,1024,140,1044,140,1065,140,1086,140,1209,140,1230,160,-968,160,-926,160,-905,160,-156,160,-136,160,-115,160,-94,160,-73,160,-52,160,-31,160,-11,160,10,160,31,160,52,160,73,160,93,160,114,160,135,160,156,160,177,160,197,160,218,160,239,160,260,160,281,160,301,160,322,160,343,160,364,160,385,160,447,160,468,160,489,160,509,160,738,160,759,160,780,160,801,160,946,160,988,160,1009,160,1030,160,1050,160,1071,160,1217,180,-1022,180,-1001,180,-980,180,-959,180,-938,180,-917,180,-896,180,-770,180,-664,180,-160,180,-139,180,-118,180,-97,180,-76,180,-55,180,-34,180,-13,180,9,180,30,180,51,180,72,180,93,180,114,180,135,180,156,180,177,180,198,180,219,180,240,180,261,180,282,180,303,180,324,180,345,180,366,180,429,180,450,180,471,180,492,180,513,180,534,180,555,180,745,180,766,180,787,180,808,180,829,180,955,180,976,180,997,180,1018,180,1039,180,1060,180,1207,200,-1055,200,-1034,200,-1013,200,-991,200,-970,200,-885,200,-757,200,-161,200,-140,200,-119,200,-97,200,-76,200,-55,200,-33,200,-12,200,9,200,30,200,52,200,73,200,94,200,116,200,137,200,158,200,179,200,201,200,222,200,243,200,265,200,286,200,307,200,328,200,350,200,413,200,435,200,456,200,477,200,499,200,520,200,541,200,562,200,733,200,754,200,775,200,797,200,818,200,839,200,860,200,946,200,967,200,988,200,1009,200,1031,200,1052,220,-1045,220,-1023,220,-1002,220,-980,220,-786,220,-161,220,-139,220,-117,220,-96,220,-74,220,-53,220,-31,220,-10,220,12,220,34,220,55,220,77,220,98,220,120,220,141,220,163,220,185,220,206,220,228,220,249,220,271,220,292,220,314,220,335,220,357,220,400,220,422,220,443,220,465,220,486,220,508,220,530,220,551,220,573,220,594,220,702,220,724,220,745,220,767,220,788,220,810,220,832,220,853,220,875,220,896,220,939,220,961,220,983,220,1004,220,1026,220,1047,220,1069,220,1090,220,1112,240,-1099,240,-1056,240,-1034,240,-1012,240,-990,240,-136,240,-114,240,-92,240,-70,240,-49,240,-27,240,-5,240,17,240,39,240,61,240,83,240,105,240,127,240,148,240,170,240,192,240,214,240,236,240,258,240,280,240,302,240,324,240,345,240,389,240,411,240,433,240,455,240,477,240,499,240,521,240,543,240,564,240,696,240,718,240,740,240,761,240,783,240,805,240,827,240,849,240,871,240,893,240,915,240,937,240,958,240,980,240,1002,240,1024,240,1046,240,1068,240,1090,240,1112,240,1134,240,1156,240,1177,260,-1088,260,-1066,260,-1043,260,-1021,260,-999,260,-977,260,-131,260,-109,260,-87,260,-64,260,-42,260,-20,260,2,260,25,260,47,260,69,260,91,260,114,260,136,260,158,260,180,260,203,260,225,260,247,260,269,260,292,260,314,260,336,260,381,260,403,260,425,260,447,260,470,260,492,260,581,260,603,260,625,260,648,260,670,260,692,260,714,260,737,260,759,260,781,260,803,260,826,260,848,260,870,260,892,260,915,260,937,260,959,260,982,260,1004,260,1026,260,1048,260,1071,260,1093,260,1115,260,1137,260,1160,260,1182,280,-1143,280,-1098,280,-1075,280,-1053,280,-1030,280,-1007,280,-985,280,-826,280,-124,280,-101,280,-78,280,-56,280,-33,280,-11,280,12,280,35,280,57,280,80,280,103,280,125,280,148,280,171,280,193,280,216,280,239,280,261,280,284,280,307,280,329,280,352,280,375,280,397,280,420,280,442,280,465,280,533,280,556,280,578,280,601,280,624,280,646,280,669,280,692,280,714,280,737,280,760,280,782,280,805,280,828,280,850,280,873,280,896,280,918,280,941,280,963,280,986,280,1009,280,1031,280,1054,280,1077,280,1099,280,1122,280,1145,280,1167,280,1190,300,-1153,300,-1107,300,-1084,300,-1061,300,-1038,300,-1015,300,-992,300,-969,300,-946,300,-922,300,-899,300,-853,300,-830,300,-91,300,-68,300,-45,300,-22,300,1,300,24,300,48,300,71,300,94,300,117,300,140,300,163,300,186,300,209,300,232,300,255,300,278,300,302,300,325,300,348,300,371,300,394,300,417,300,440,300,463,300,486,300,509,300,532,300,556,300,579,300,602,300,625,300,648,300,671,300,694,300,717,300,740,300,763,300,787,300,810,300,833,300,856,300,879,300,902,300,925,300,948,300,971,300,994,300,1017,300,1041,300,1064,300,1087,300,1110,300,1133,300,1156,300,1179,300,1202,320,-1163,320,-1140,320,-1116,320,-1092,320,-1069,320,-1045,320,-1022,320,-998,320,-975,320,-951,320,-927,320,-904,320,-880,320,-857,320,-833,320,-809,320,-78,320,-55,320,-31,320,-8,320,16,320,40,320,63,320,87,320,110,320,134,320,205,320,228,320,370,320,393,320,417,320,440,320,464,320,488,320,511,320,535,320,558,320,582,320,606,320,629,320,653,320,676,320,700,320,723,320,747,320,771,320,794,320,818,320,841,320,865,320,889,320,912,320,936,320,959,320,983,320,1006,320,1030,320,1054,320,1077,320,1101,320,1124,320,1148,320,1172,320,1195,320,1313,340,-1173,340,-1149,340,-1125,340,-1100,340,-1076,340,-1052,340,-1028,340,-1004,340,-980,340,-956,340,-932,340,-907,340,-883,340,-859,340,-835,340,-811,340,-787,340,-63,340,-39,340,-15,340,9,340,33,340,58,340,82,340,371,340,395,340,419,340,444,340,468,340,492,340,516,340,540,340,564,340,588,340,612,340,637,340,661,340,685,340,709,340,733,340,757,340,781,340,805,340,830,340,854,340,878,340,902,340,926,340,950,340,974,340,998,340,1023,340,1047,340,1071,340,1095,340,1119,340,1143,340,1167,340,1191,340,1312,340,1336,340,1360,360,-1207,360,-1182,360,-1157,360,-1133,360,-1108,360,-1083,360,-1058,360,-1034,360,-1009,360,-984,360,-959,360,-935,360,-910,360,-885,360,-861,360,-836,360,-811,360,-786,360,-762,360,5,360,29,360,54,360,79,360,104,360,375,360,400,360,425,360,450,360,474,360,499,360,524,360,549,360,573,360,598,360,623,360,647,360,672,360,697,360,722,360,746,360,771,360,796,360,820,360,845,360,870,360,895,360,919,360,944,360,969,360,994,360,1018,360,1043,360,1068,360,1092,360,1117,360,1142,360,1167,360,1191,360,1265,360,1290,360,1364,360,1389,380,-1216,380,-1191,380,-1165,380,-1140,380,-1115,380,-1089,380,-1064,380,-1039,380,-1013,380,-988,380,-962,380,-937,380,-912,380,-886,380,-861,380,-836,380,-810,380,-785,380,-74,380,-49,380,-23,380,129,380,230,380,281,380,307,380,332,380,357,380,383,380,408,380,433,380,459,380,484,380,560,380,586,380,611,380,637,380,662,380,687,380,713,380,738,380,763,380,789,380,814,380,840,380,865,380,890,380,916,380,941,380,966,380,992,380,1017,380,1043,380,1068,380,1093,380,1119,380,1144,380,1170,380,1271,380,1398,400,-1226,400,-1200,400,-1173,400,-1147,400,-1121,400,-1095,400,-1069,400,-1043,400,-1017,400,-991,400,-965,400,-938,400,-912,400,-886,400,-860,400,-834,400,-808,400,-782,400,-756,400,-77,400,-51,400,-25,400,158,400,210,400,236,400,289,400,315,400,341,400,367,400,393,400,419,400,445,400,471,400,550,400,576,400,602,400,628,400,654,400,680,400,706,400,732,400,759,400,785,400,811,400,837,400,863,400,889,400,915,400,941,400,967,400,994,400,1020,400,1046,400,1072,400,1098,400,1124,400,1150,400,1176,400,1229,400,1255,400,1411,420,-1235,420,-1208,420,-1181,420,-1154,420,-1127,420,-1100,420,-1073,420,-1046,420,-1020,420,-993,420,-966,420,-939,420,-912,420,-885,420,-858,420,-831,420,-804,420,-777,420,-750,420,-723,420,-78,420,-51,420,-24,420,3,420,30,420,138,420,192,420,218,420,245,420,272,420,434,420,461,420,541,420,568,420,595,420,622,420,649,420,676,420,703,420,730,420,757,420,784,420,811,420,837,420,864,420,891,420,918,420,945,420,972,420,999,420,1026,420,1053,420,1080,420,1107,420,1133,420,1160,420,1187,420,1214,420,1241,420,1268,420,1295,420,1403,440,-1216,440,-1188,440,-1161,440,-1133,440,-1105,440,-1077,440,-1049,440,-1022,440,-994,440,-966,440,-938,440,-910,440,-882,440,-855,440,-827,440,-799,440,-771,440,-743,440,-716,440,-660,440,7,440,35,440,63,440,118,440,174,440,202,440,230,440,257,440,285,440,396,440,424,440,452,440,535,440,563,440,591,440,619,440,647,440,674,440,702,440,730,440,758,440,786,440,814,440,841,440,869,440,897,440,925,440,953,440,980,440,1008,440,1036,440,1064,440,1092,440,1119,440,1147,440,1175,440,1203,440,1231,440,1258,440,1286,440,1314,440,1342,440,1425,440,1453,460,-1224,460,-1195,460,-1167,460,-1138,460,-1109,460,-1080,460,-1051,460,-1023,460,-994,460,-965,460,-936,460,-907,460,-879,460,-850,460,-821,460,-792,460,-764,460,-735,460,-706,460,-677,460,-648,460,14,460,43,460,71,460,100,460,129,460,158,460,187,460,215,460,244,460,273,460,302,460,388,460,417,460,446,460,474,460,532,460,561,460,590,460,618,460,647,460,676,460,705,460,734,460,762,460,791,460,820,460,849,460,878,460,906,460,935,460,964,460,993,460,1022,460,1050,460,1079,460,1108,460,1137,460,1165,460,1194,460,1223,460,1252,460,1281,460,1309,460,1338,460,1367,480,-1232,480,-1202,480,-1172,480,-1142,480,-1113,480,-1083,480,-1053,480,-1023,480,-993,480,-963,480,-933,480,-903,480,-873,480,-844,480,-814,480,-784,480,-754,480,-724,480,-664,480,-575,480,-545,480,-37,480,-7,480,23,480,53,480,83,480,113,480,143,480,173,480,203,480,232,480,262,480,292,480,322,480,352,480,382,480,412,480,442,480,472,480,501,480,531,480,561,480,591,480,621,480,651,480,681,480,711,480,741,480,770,480,800,480,830,480,860,480,890,480,920,480,950,480,980,480,1010,480,1040,480,1069,480,1099,480,1129,480,1159,480,1189,480,1219,480,1249,480,1279,480,1309,480,1338,480,1368,500,-1271,500,-1240,500,-1209,500,-1178,500,-1147,500,-1115,500,-1084,500,-1053,500,-1022,500,-991,500,-960,500,-929,500,-898,500,-867,500,-835,500,-804,500,-773,500,-742,500,-711,500,-680,500,36,500,67,500,98,500,129,500,160,500,191,500,222,500,254,500,285,500,316,500,347,500,378,500,409,500,440,500,471,500,502,500,534,500,565,500,596,500,627,500,658,500,689,500,720,500,751,500,783,500,814,500,845,500,876,500,907,500,938,500,969,500,1000,500,1031,500,1063,500,1094,500,1125,500,1156,500,1187,500,1218,500,1249,500,1280,500,1311,500,1343,500,1374,500,1405,500,1436,520,-1248,520,-1215,520,-1183,520,-1150,520,-1118,520,-1085,520,-1053,520,-1020,520,-988,520,-955,520,-923,520,-890,520,-858,520,-825,520,-760,520,-728,520,-695,520,-663,520,-631,520,-598,520,-566,520,-78,520,-46,520,-13,520,52,520,84,520,117,520,149,520,182,520,214,520,247,520,279,520,312,520,344,520,377,520,409,520,441,520,474,520,506,520,539,520,571,520,604,520,636,520,669,520,701,520,734,520,766,520,799,520,831,520,864,520,896,520,929,520,961,520,994,520,1026,520,1059,520,1091,520,1124,520,1156,520,1189,520,1221,520,1254,520,1286,520,1319,520,1351,520,1384,520,1416,520,1578,540,-1324,540,-1290,540,-1256,540,-1222,540,-1188,540,-1154,540,-1119,540,-1085,540,-1051,540,-1017,540,-983,540,-949,540,-915,540,-881,540,-847,540,-779,540,-745,540,-711,540,-677,540,-643,540,-609,540,-575,540,-65,540,105,540,174,540,208,540,242,540,276,540,310,540,344,540,378,540,412,540,446,540,480,540,514,540,548,540,582,540,616,540,650,540,684,540,718,540,752,540,786,540,820,540,854,540,888,540,922,540,956,540,990,540,1024,540,1058,540,1092,540,1126,540,1160,540,1194,540,1228,540,1262,540,1296,540,1330,540,1364,540,1398,540,1569,540,1603,560,-1585,560,-1299,560,-1264,560,-1228,560,-1192,560,-1156,560,-1120,560,-1085,560,-1049,560,-1013,560,-977,560,-942,560,-906,560,-763,560,-727,560,-691,560,-655,560,-620,560,-47,560,96,560,131,560,239,560,274,560,310,560,346,560,382,560,417,560,453,560,489,560,525,560,561,560,596,560,632,560,668,560,704,560,739,560,775,560,811,560,847,560,882,560,918,560,954,560,990,560,1026,560,1061,560,1097,560,1133,560,1169,560,1204,560,1240,560,1276,560,1312,560,1347,560,1562,560,1598,580,-1574,580,-1309,580,-1272,580,-1234,580,-1196,580,-1158,580,-1121,580,-1083,580,-1045,580,-1007,580,-970,580,-932,580,-743,580,-705,580,-668,580,-630,580,125,580,163,580,276,580,314,580,351,580,389,580,427,580,464,580,502,580,540,580,578,580,615,580,653,580,691,580,729,580,766,580,804,580,842,580,880,580,917,580,955,580,993,580,1031,580,1068,580,1106,580,1144,580,1182,580,1219,580,1257,580,1295,580,1333,580,1370,580,1597,600,-1640,600,-1600,600,-1560,600,-1400,600,-1360,600,-1320,600,-1280,600,-1240,600,-1200,600,-1160,600,-1120,600,-1080,600,-1040,600,-1000,600,-960,600,-760,600,-720,600,80,600,120,600,160,600,240,600,320,600,360,600,400,600,440,600,480,600,520,600,560,600,600,600,640,600,680,600,720,600,760,600,800,600,840,600,880,600,920,600,960,600,1000,600,1040,600,1080,600,1120,600,1160,600,1200,600,1240,600,1280,600,1320,600,1360,600,1400,600,1440,600,1480,600,1520,600,1640,620,-1630,620,-1587,620,-1544,620,-1502,620,-1459,620,-1417,620,-1374,620,-1331,620,-1289,620,-1246,620,-1204,620,-1161,620,-1118,620,-1076,620,-1033,620,-991,620,-948,620,-778,620,-735,620,-479,620,-437,620,74,620,117,620,160,620,245,620,287,620,330,620,373,620,415,620,458,620,500,620,543,620,586,620,628,620,671,620,713,620,756,620,799,620,841,620,884,620,926,620,969,620,1012,620,1054,620,1097,620,1139,620,1182,620,1225,620,1267,620,1310,620,1352,620,1395,620,1438,620,1480,620,1523,620,1565,620,1608,620,1651,620,1693,620,1736,640,-1572,640,-1526,640,-1481,640,-1435,640,-1389,640,-1344,640,-1298,640,-1253,640,-1207,640,-1161,640,-1116,640,-1070,640,-1024,640,-979,640,-933,640,-842,640,-705,640,-659,640,-477,640,-431,640,-203,640,116,640,162,640,253,640,299,640,344,640,390,640,436,640,481,640,527,640,572,640,618,640,664,640,709,640,755,640,801,640,846,640,892,640,937,640,983,640,1029,640,1074,640,1120,640,1166,640,1211,640,1257,640,1302,640,1348,640,1394,640,1439,640,1485,640,1531,640,1576,640,1622,640,1667,640,1713,640,1759,660,-1800,660,-1751,660,-1702,660,-1652,660,-1603,660,-1554,660,-1505,660,-1456,660,-1407,660,-1357,660,-1308,660,-1259,660,-1210,660,-1161,660,-1112,660,-1062,660,-1013,660,-964,660,-915,660,-866,660,-718,660,-522,660,-472,660,-423,660,-374,660,-227,660,-177,660,167,660,216,660,265,660,314,660,413,660,462,660,511,660,560,660,609,660,659,660,708,660,757,660,806,660,855,660,904,660,954,660,1003,660,1052,660,1101,660,1150,660,1199,660,1249,660,1298,660,1347,660,1396,660,1445,660,1495,660,1544,660,1593,660,1642,660,1691,660,1740,660,1790,680,-1800,680,-1640,680,-1586,680,-1533,680,-1480,680,-1426,680,-1373,680,-1319,680,-1266,680,-1213,680,-1159,680,-1053,680,-946,680,-892,680,-839,680,-732,680,-679,680,-519,680,-465,680,-412,680,-358,680,175,680,229,680,282,680,336,680,389,680,442,680,549,680,603,680,656,680,709,680,763,680,816,680,869,680,923,680,976,680,1030,680,1083,680,1136,680,1190,680,1243,680,1297,680,1350,680,1403,680,1457,680,1510,680,1564,680,1617,680,1670,680,1724,680,1777,700,-1625,700,-1566,700,-1508,700,-1274,700,-1157,700,-1098,700,-1040,700,-981,700,-923,700,-806,700,-747,700,-689,700,-514,700,-455,700,-397,700,-338,700,-280,700,247,700,714,700,773,700,831,700,890,700,948,700,1007,700,1065,700,1124,700,1182,700,1241,700,1299,700,1358,700,1416,700,1475,700,1533,700,1592,700,1709,720,-1218,720,-1153,720,-1088,720,-894,720,-829,720,-764,720,-506,720,-441,720,-376,720,-311,720,-247,720,530,720,724,720,789,720,854,720,918,720,983,720,1048,720,1112,720,1177,720,1242,720,1436,740,-1220,740,-929,740,-494,740,-421,740,-349,740,-276,740,885,740,957,740,1030,740,1102,760,-1160,760,-1080,760,-1000,760,-920,760,-600,760,-520,760,-440,760,-360,760,-280,760,-200,760,600,760,1000,760,1080,760,1400,780,-1000,780,-840,780,-680,780,-600,780,-520,780,-440,780,-360,780,-280,780,-200,780,1000,800,-920,800,-840,800,-760,800,-600,800,-520,800,-440,800,-360,800,-280,800,-200,800,200];
-  const DEST=[
-    {n:'London',c:'England',lat:51.5,lon:-0.13,f:'🇬🇧'},
-    {n:'New York',c:'USA',lat:40.7,lon:-74,f:'🇺🇸'},
-    {n:'Cairo',c:'Egypt',lat:30.04,lon:31.24,f:'🇪🇬'},
-    {n:'Riyadh',c:'Saudi Arabia',lat:24.71,lon:46.68,f:'🇸🇦'},
-    {n:'Dubai',c:'UAE',lat:25.2,lon:55.27,f:'🇦🇪'},
-  ];
-  // review spots (replace with real reviews later)
-  const track=document.getElementById('track');
-  const card=d=>'<article class="rev"><div class="stars">★★★★★</div><p>This spot is saved for a real client in '+d.c+'. Work with me and your honest review goes right here.</p><div class="who"><div class="av">?</div><div><b>Your name here</b><small>'+d.f+' '+d.n+', '+d.c+'</small></div><span class="open">Spot open</span></div></article>';
+  const track=document.getElementById('track'); if(!track) return;
   const REAL=[
     {n:'Ethan',w:'Liverpool, England',f:'🇬🇧',k:'Website build',t:"Dario did an absolutely fantastic job building my website. The 3D objects and interactive elements make the website look incredibly professional, modern, and unique. His attention to detail, creativity, and technical skills really stood out throughout the process. He understood my vision and brought it to life even better than I expected. Highly recommend Dario to anyone looking for a talented web developer who can deliver something truly impressive!"},
     {n:'Klaudia',w:'Katowice, Poland',f:'🇵🇱',k:'Online store',t:"I'm absolutely delighted with my new cosmetics store website! Dario did an excellent job creating a beautiful, elegant design that perfectly matches my brand. Everything looks fantastic, and I'm really happy with the final result. Highly recommend his work!"},
@@ -1396,72 +1410,9 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
   const esc=v=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;');
   const AVC=['#3a7bd5','#c2185b','#2e7d5b','#b8860b','#6a4fb3'];
   const real=(r,i)=>'<article class="rev real" style="width:'+Math.round(Math.min(430,Math.max(350,r.t.length*0.95)))+'px"><div class="rtop"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><span class="via">via WhatsApp</span></div><p>'+esc(r.t)+'</p><div class="who"><div class="av" style="background:'+AVC[i%AVC.length]+';color:#fff">'+r.n[0]+'</div><div><b>'+r.n+'</b><small>'+r.f+' '+r.w+'</small></div><span class="open kind">'+r.k+'</span></div></article>';
-  const OPEN=DEST.filter(d=>['London'].includes(d.n));
+  
   const row=REAL.map(real).join('');
   track.innerHTML=row+row;
-  const dl=document.getElementById('dests');
-  dl.innerHTML=DEST.map((d,i)=>'<li data-i="'+i+'"><span class="fl">'+d.f+'</span><b>'+d.n+', '+d.c+'</b><span>Ready to deliver</span></li>').join('');
-  const lis=[...dl.children];
-
-  const C=document.getElementById('globe'), x=C.getContext('2d');
-  const D2R=Math.PI/180;
-  const vec=(lat,lon)=>[Math.cos(lat*D2R)*Math.sin(lon*D2R),Math.sin(lat*D2R),Math.cos(lat*D2R)*Math.cos(lon*D2R)];
-  const land=[]; for(let i=0;i<LAND.length;i+=2) land.push(vec(LAND[i]/10,LAND[i+1]/10));
-  DEST.forEach(d=>d.v=vec(d.lat,d.lon));
-  const ROUTE=[0,1,2,3,4];
-  function slerp(a,b,t){ const d=Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])), w=Math.acos(d)||1e-6, s=Math.sin(w);
-    const k1=Math.sin((1-t)*w)/s, k2=Math.sin(t*w)/s; return [a[0]*k1+b[0]*k2,a[1]*k1+b[1]*k2,a[2]*k1+b[2]*k2]; }
-  let lon0=0, lat0=22, W=0,H=0,R=0,cx=0,cy=0,dpr=1;
-  function rot(v){ const cl=Math.cos(-lon0*D2R), sl=Math.sin(-lon0*D2R); let X=v[0]*cl+v[2]*sl, Z=-v[0]*sl+v[2]*cl, Y=v[1];
-    const ca=Math.cos(lat0*D2R), sa=Math.sin(lat0*D2R); const Y2=Y*ca-Z*sa, Z2=Y*sa+Z*ca; return [X,Y2,Z2]; }
-  const proj=(v,alt=1)=>{ const r=rot(v); return {x:cx+r[0]*R*alt,y:cy-r[1]*R*alt,z:r[2]}; };
-  function size(){ dpr=Math.min(devicePixelRatio||1,2); const b=C.getBoundingClientRect(); W=b.width; H=b.height; C.width=W*dpr; C.height=H*dpr; x.setTransform(dpr,0,0,dpr,0,0); R=Math.min(W,H)*.4; cx=W/2; cy=H/2; }
-  addEventListener('resize',size); size();
-  const LEG=4.2, STOP=1.8;
-  const planes=[{off:0},{off:(LEG+STOP)*2.5}];
-  const pops=[];
-  let t0=performance.now(), last=t0, running=false, active=-1;
-  function legState(tt){ const cyc=(LEG+STOP)*ROUTE.length, u=((tt%cyc)+cyc)%cyc, leg=Math.floor(u/(LEG+STOP)), w=u-leg*(LEG+STOP);
-    return {from:ROUTE[leg],to:ROUTE[(leg+1)%ROUTE.length],t:Math.min(1,w/LEG),landed:w>=LEG,leg}; }
-  function draw(now){
-    const dt=Math.min(.05,(now-last)/1000); last=now; const T=(now-t0)/1000;
-    const st0=legState(T+planes[0].off);
-    const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-    const pv=slerp(DEST[st0.from].v,DEST[st0.to].v,ease(st0.t));
-    const tlon=Math.atan2(pv[0],pv[2])/D2R, tlat=Math.asin(pv[1])/D2R;
-    let dl=((tlon-lon0+540)%360)-180; lon0+=dl*Math.min(1,dt*1.6); lat0+=((tlat*.6+8)-lat0)*Math.min(1,dt*1.2);
-    x.clearRect(0,0,W,H);
-    const gl=x.createRadialGradient(cx,cy,R*.2,cx,cy,R*1.5); gl.addColorStop(0,'rgba(179,18,58,.18)'); gl.addColorStop(.6,'rgba(255,61,61,.06)'); gl.addColorStop(1,'rgba(0,0,0,0)'); x.fillStyle=gl; x.fillRect(0,0,W,H);
-    const gb=x.createRadialGradient(cx-R*.35,cy-R*.4,R*.1,cx,cy,R); gb.addColorStop(0,'#1d1424'); gb.addColorStop(1,'#0e0808'); x.fillStyle=gb; x.beginPath(); x.arc(cx,cy,R,0,7); x.fill();
-    x.strokeStyle='rgba(255,90,78,.35)'; x.lineWidth=1.2; x.beginPath(); x.arc(cx,cy,R,0,7); x.stroke();
-    for(const v of land){ const p=proj(v); if(p.z<=0) continue; const a=.18+p.z*.7; x.fillStyle='rgba(244,238,232,'+a.toFixed(3)+')'; const s=1.1+p.z*1.1; x.fillRect(p.x-s/2,p.y-s/2,s,s); }
-    DEST.forEach((d,i)=>{ const p=proj(d.v); if(p.z<=0) return; const pul=(T*.8+i*.3)%1;
-      x.strokeStyle='rgba(255,90,78,'+(1-pul)*.8+')'; x.lineWidth=1.5; x.beginPath(); x.arc(p.x,p.y,4+pul*16,0,7); x.stroke();
-      x.fillStyle='#ff5a4e'; x.beginPath(); x.arc(p.x,p.y,3.6,0,7); x.fill();
-      x.fillStyle='rgba(244,238,232,.85)'; x.font='500 11px Inter Tight, sans-serif'; x.fillText(d.n,p.x+8,p.y-7); });
-    let nowActive=-1;
-    planes.forEach((pl,pi)=>{ const st=legState(T+pl.off), A=DEST[st.from].v, B=DEST[st.to].v, et=ease(st.t);
-      const pts=[]; for(let k=0;k<=48;k++){ const tt=k/48, v=slerp(A,B,tt); pts.push(proj(v,1+.16*Math.sin(Math.PI*tt))); }
-      x.setLineDash([3,5]); x.strokeStyle='rgba(244,238,232,.18)'; x.lineWidth=1; x.beginPath(); pts.forEach((p,k)=>{ if(p.z<-.05) return; k?x.lineTo(p.x,p.y):x.moveTo(p.x,p.y); }); x.stroke(); x.setLineDash([]);
-      const n=Math.max(1,Math.round(et*48)); const g=x.createLinearGradient(pts[0].x,pts[0].y,pts[n].x,pts[n].y); g.addColorStop(0,'rgba(255,178,122,0)'); g.addColorStop(1,'rgba(255,61,61,.95)');
-      x.strokeStyle=g; x.lineWidth=2.2; x.beginPath(); for(let k=0;k<=n;k++){ const p=pts[k]; k?x.lineTo(p.x,p.y):x.moveTo(p.x,p.y); } x.stroke();
-      if(!st.landed){ const v=slerp(A,B,et), v2=slerp(A,B,Math.min(1,et+.01)), alt=1+.16*Math.sin(Math.PI*et);
-        const p=proj(v,alt), q=proj(v2,1+.16*Math.sin(Math.PI*Math.min(1,et+.01))); if(p.z>-.1){ const ang=Math.atan2(q.y-p.y,q.x-p.x);
-          x.save(); x.translate(p.x,p.y); x.rotate(ang); x.shadowColor='#ff3d3d'; x.shadowBlur=14; x.fillStyle='#fff';
-          x.beginPath(); x.moveTo(9,0); x.lineTo(-6,-6); x.lineTo(-3,0); x.lineTo(-6,6); x.closePath(); x.fill(); x.restore(); } }
-      else { if(!pl.popLeg||pl.popLeg!==st.leg+'-'+Math.floor((T+pl.off)/((LEG+STOP)*ROUTE.length))){ pl.popLeg=st.leg+'-'+Math.floor((T+pl.off)/((LEG+STOP)*ROUTE.length)); pops.push({d:st.to,born:T}); } }
-      if(pi===0) nowActive=st.landed?st.to:-1; });
-    if(nowActive!==active){ active=nowActive; lis.forEach((li,i)=>li.classList.toggle('on',i===active)); }
-    for(let i=pops.length-1;i>=0;i--){ const pp=pops[i], age=T-pp.born; if(age>STOP+.4){ pops.splice(i,1); continue; }
-      const d=DEST[pp.d], p=proj(d.v); if(p.z<=0) continue; const a=Math.min(1,age*4)*Math.min(1,(STOP+.4-age)*3), yy=p.y-30-age*6;
-      const txt='Ready to deliver · '+d.n+', '+d.c; x.font='600 12px Inter Tight, sans-serif'; const tw=x.measureText(txt).width+44;
-      x.globalAlpha=a; x.fillStyle='rgba(16,9,9,.92)'; x.strokeStyle='rgba(95,211,141,.7)'; x.lineWidth=1; x.beginPath(); x.roundRect(p.x-tw/2,yy-16,tw,30,15); x.fill(); x.stroke();
-      x.fillStyle='#5fd38d'; x.beginPath(); x.arc(p.x-tw/2+16,yy-1,4,0,7); x.fill(); x.fillStyle='#f4eee8'; x.fillText(txt,p.x-tw/2+28,yy+3); x.globalAlpha=1; }
-    if(running) requestAnimationFrame(draw);
-  }
-  const start=()=>{ if(!running){ running=true; last=performance.now(); requestAnimationFrame(draw); } };
-  if('IntersectionObserver' in window) new IntersectionObserver(es=>{ es.forEach(e=>{ if(e.isIntersecting) start(); else running=false; }); }).observe(C); else start();
-  draw(performance.now());
 })();
 </script>
 
@@ -1503,24 +1454,12 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
 
 <script>
 (function(){
-  const AR={"Kind words": "كلمات طيبة", "from clients.": "من العملاء.", "Real reviews from people I've built for, shared with their permission.": "تقييمات حقيقية من أشخاص صمّمت لهم مواقعهم، تُنشر بإذنهم.", "Website build": "بناء موقع", "via WhatsApp": "عبر واتساب", "Online store": "متجر إلكتروني", "Setup $1,500, then $220/month to keep it running — fixes, changes and monitoring included.": "إعداد بسعر 1,500$ ثم 220$ شهرياً لتشغيله — تشمل الإصلاحات والتعديلات والمراقبة.", "Ready in 5–7 days, or 3–5 days with express delivery (+$400).": "جاهز خلال 5–7 أيام، أو 3–5 أيام مع التسليم السريع (+400$).", "I set it up on your own account, so there are no hosting fees to pay me.": "أجهّزه على حسابك الخاص، فلا توجد رسوم استضافة تدفعها لي.", "Ask about the bot": "اسأل عن الروبوت", "Basic": "الأساسية", "/month": "/شهرياً", "Hosting watched 24/7": "استضافة مراقبة على مدار الساعة", "Monthly backup": "نسخة احتياطية شهرية", "Security and software updates": "تحديثات الأمان والبرمجيات", "Fixes if anything breaks": "إصلاح أي عطل", "Ask about this plan": "اسأل عن هذه الخطة", "/month": "/شهرياً", "Everything in Basic": "كل ما في الأساسية", "Up to 1 hour of changes a month": "حتى ساعة تعديلات شهرياً", "Weekly backups": "نسخ احتياطية أسبوعية", "Speed check every month": "فحص السرعة كل شهر", "Ask about this plan": "اسأل عن هذه الخطة", "Plus": "بلس", "/month": "/شهرياً", "Everything in Standard": "كل ما في القياسية", "Up to 3 hours of changes a month": "حتى 3 ساعات تعديلات شهرياً", "Priority replies within 24 hours": "رد سريع خلال 24 ساعة", "Monthly visitor report": "تقرير زوار شهري", "Ask about this plan": "اسأل عن هذه الخطة", "After launch": "بعد الإطلاق", "Care plans &": "خطط العناية و", "chat bots.": "روبوتات المحادثة.", "A care plan is a small monthly fee that keeps your website looked after once it's live. I keep it online, backed up and secure, fix anything that breaks, and make your small changes — new prices, photos, opening hours — so you never have to touch it.": "خطة العناية رسم شهري بسيط للاهتمام بموقعك بعد إطلاقه. أبقيه يعمل ومحفوظاً وآمناً، وأصلح أي عطل، وأنفذ تعديلاتك الصغيرة — أسعار جديدة، صور، ساعات العمل — دون أن تلمس شيئاً.", "Optional — your site is yours either way. No contract: cancel any month.": "اختيارية — موقعك ملكك في كل الأحوال. بلا عقد: يمكنك الإلغاء في أي شهر.", "Instagram DM bot": "روبوت رسائل إنستغرام", "An assistant inside your Instagram inbox that replies to customers in seconds, day and night. It answers common questions, gives your prices, takes bookings and passes the serious buyers to you — so you never lose a customer because you were busy or asleep.": "مساعد داخل رسائل إنستغرام يرد على عملائك خلال ثوانٍ ليلاً ونهاراً. يجيب عن الأسئلة الشائعة، يعرض أسعارك، يستقبل الحجوزات ويحوّل المشترين الجادين إليك — فلا تخسر عميلاً لأنك مشغول أو نائم.", "Get a quote": "اطلب عرض سعر", "· Studio": "· ستوديو", "Worldwide": "حول العالم", "Pricing": "الأسعار", "Sound": "الصوت", "Meltpoint Studio — Professional Web Design": "ميلت بوينت ستوديو — تصميم مواقع احترافي", "Creative": "تجارب", "digital": "رقمية", "experiences.": "مبدعة.", "Meltpoint Studio is a": "ميلت بوينت ستوديو هو", "professional web design studio": "استوديو تصميم مواقع احترافي", "by Dario, building 3D and animated websites that people remember. Everything moving behind this text was designed and built in-house.": "أسسه داريو، يصمم مواقع ثلاثية الأبعاد ومتحركة لا تُنسى. كل ما يتحرك خلف هذا النص صُمم وبُني داخل الاستوديو.", "3D Websites": "مواقع ثلاثية الأبعاد", "Animated Websites": "مواقع متحركة", "Web Design": "تصميم المواقع", "See pricing": "عرض الأسعار", "Scroll to explore": "مرّر للاستكشاف", "In the studio": "داخل الاستوديو", "From first idea": "من الفكرة الأولى", "to a": "إلى", "live website.": "موقع حيّ على الإنترنت.", "Live": "مباشر", "01 Brief": "01 الفكرة", "02 Design & build": "02 التصميم والبناء", "03 Launch": "03 الإطلاق", "Services": "الخدمات", "What I": "ما الذي", "build.": "أبنيه.", "Real-time 3D objects and scenes you can scroll, spin and explore.": "مجسمات ومشاهد ثلاثية الأبعاد يمكنك التمرير فيها وتدويرها واستكشافها.", "Motion that guides the eye — reveals, transitions, scroll stories.": "حركة توجّه النظر — ظهور تدريجي وانتقالات وقصص تتكشف مع التمرير.", "Landing Pages": "صفحات الهبوط", "Launch pages for products, events and campaigns that convert.": "صفحات إطلاق للمنتجات والفعاليات والحملات تحقق نتائج.", "Portfolios": "معارض الأعمال", "Personal sites for creatives and professionals that stand out.": "مواقع شخصية مميزة للمبدعين والمحترفين.", "Business Websites": "مواقع الشركات", "Clean, fast sites for brands, studios, shops and services.": "مواقع أنيقة وسريعة للعلامات التجارية والاستوديوهات والمتاجر والخدمات.", "Product Showcases": "عروض المنتجات", "Interactive 3D product reveals, exploded views and configurators.": "عروض تفاعلية ثلاثية الأبعاد للمنتجات، بتفكيك القطع وتخصيص الخيارات.", "Inside this site": "داخل هذا الموقع", "Every part,": "كل قطعة،", "pulled apart.": "مفككة أمامك.", "Nothing off the shelf. Every piece of this scene was designed and built in-house — just for this site.": "لا شيء جاهز. كل قطعة في هذا المشهد صُممت وبُنيت داخل الاستوديو — خصيصًا لهذا الموقع.", "01 · Core": "01 · النواة", "Faceted glass gem": "جوهرة زجاجية متعددة الأوجه", "Real-looking glass that bends light, lit like a product photoshoot.": "زجاج واقعي يكسر الضوء، بإضاءة تشبه جلسة تصوير احترافية للمنتجات.", "02 · Heart": "02 · القلب", "A light that charges": "ضوء يتشحّن", "A glowing heart that builds when you hold the button.": "قلب متوهج يزداد إشراقًا عندما تضغط مطولًا على الزر.", "03 · Shell": "03 · الغلاف", "12 lens plates": "12 صفيحة عدسية", "Satin metal with polished edges — they fly apart as you scroll.": "معدن ساتان بحواف مصقولة — تتطاير متفرقة عند التمرير.", "04 · Orbit": "04 · المدار", "Melting neon screens": "شاشات نيون ذائبة", "Liquid screens circle the core — sharp facing you, melting as they turn away.": "شاشات سائلة تدور حول النواة — واضحة حين تواجهك، وتذوب حين تبتعد.", "05 · Trails": "05 · الآثار", "Frames that bleed": "إطارات تسيل", "Scroll fast and every frame smears, drips and tears into the next.": "مرّر بسرعة وسيسيل كل إطار ويتمزق في الإطار التالي.", "06 · Direction": "06 · الإخراج", "Scroll is the camera": "التمرير هو الكاميرا", "Each section is a camera shot. Your scroll is the director.": "كل قسم لقطة سينمائية، وأنت المخرج بتمريرك.", "Selected work": "أعمال مختارة", "Project": "مشروع", "Live · You're on it": "مباشر · أنت عليه الآن", "The Core: Melt Edition": "النواة: إصدار الذوبان", "An immersive 3D portfolio: a hand-built glass core wrapped in metal plates, orbited by liquid neon screens that melt and glitch as you scroll — with a charge-up, a blast and generated sound.": "معرض أعمال ثلاثي الأبعاد غامر: نواة زجاجية مصنوعة يدويًا تحيط بها صفائح معدنية، وتدور حولها شاشات نيون سائلة تذوب وتتشوش مع التمرير — مع شحن وانفجار وصوت مولَّد.", "Client": "العميل", "Meltpoint Studio": "ميلت بوينت ستوديو", "Type": "النوع", "3D portfolio": "معرض أعمال ثلاثي الأبعاد", "Style": "الأسلوب", "3D, motion & glitch": "ثلاثي الأبعاد وحركة وتشويش", "Interactive sound design": "تصميم صوتي تفاعلي", "Experience": "التجربة", "Fully interactive": "تفاعلية بالكامل", "Devices": "الأجهزة", "Desktop & mobile": "الكمبيوتر والجوال", "Melting trails": "آثار ذائبة", "Glass & metal": "زجاج ومعدن", "Scroll-driven story": "قصة تتحرك بالتمرير", "Melting screens": "شاشات ذائبة", "Glitch effects": "مؤثرات التشويش", "Interactive sound": "صوت تفاعلي", "Hold": "اضغط", "Try it.": "جرّبها.", "Press and hold — the core charges and the screens melt. Let go at full power to blast it apart.": "اضغط مطولًا — تتشحن النواة وتذوب الشاشات. اترك الزر عند الطاقة الكاملة لتفجيرها.", "Concept designs": "تصاميم تجريبية", "— examples of what I can build for you. Not client work.": "— أمثلة على ما يمكنني بناؤه لك. ليست أعمالًا لعملاء.", "Slow coffee, warm rooms.": "قهوة على مهل، وأجواء دافئة.", "Concept · Restaurant / Café": "تصميم تجريبي · مطعم / مقهى", "Launching in 12 : 08 : 44": "الإطلاق خلال 12 : 08 : 44", "Join the waitlist": "انضم لقائمة الانتظار", "Concept · Product Launch": "تصميم تجريبي · إطلاق منتج", "Shop the drop →": "تسوّق الإصدار ←", "Concept · Online Store": "تصميم تجريبي · متجر إلكتروني", "Explore in 3D": "استكشف بالأبعاد الثلاثية", "Concept · 3D Product": "تصميم تجريبي · منتج ثلاثي الأبعاد", "Project 02 — could be yours": "المشروع 02 — قد يكون مشروعك", "Portfolios, launches, product showcases, business sites.": "معارض أعمال، وصفحات إطلاق، وعروض منتجات، ومواقع شركات.", "See pricing →": "عرض الأسعار ←", "Build my website": "ابنِ موقعي", "Build my automation": "ابنِ أتمتتي", "Process": "آلية العمل", "Idea to": "من الفكرة", "launch.": "إلى الإطلاق.", "Discover": "الاكتشاف", "Your goals, your audience, the feeling the site should leave.": "أهدافك، وجمهورك، والانطباع الذي يجب أن يتركه موقعك.", "Design": "التصميم", "Art direction, layout, motion and 3D concepts — previewed before build.": "الإخراج الفني والتخطيط والحركة والأفكار ثلاثية الأبعاد — تراها قبل البناء.", "Build": "البناء", "Hand-crafted design, animation and 3D, tested on desktop and mobile.": "تصميم وحركة وأبعاد ثلاثية مصنوعة بعناية، ومختبرة على الكمبيوتر والجوال.", "Launch": "الإطلاق", "Launched live on your domain, ready to share and grow.": "إطلاق مباشر على نطاقك، جاهز للمشاركة والنمو.", "What's included": "ماذا يشمل", "Everything,": "كل شيء،", "handled.": "علينا.", "Launch & hosting": "الإطلاق والاستضافة", "Premium hosting": "استضافة مميزة", "Fast worldwide — set up and managed for you": "سريعة حول العالم — نجهزها وندير كل شيء عنك", "Launch handled": "الإطلاق علينا", "I take care of every technical step": "أتولى كل خطوة تقنية", "Private preview link": "رابط معاينة خاص", "Review drafts before anything goes public": "راجع المسودات قبل نشر أي شيء", "Your own domain": "نطاقك الخاص", "yourname.com, connected with SSL": "yourname.com، مربوط بشهادة أمان SSL", "Every site comes with": "كل موقع يشمل", "Custom design": "تصميم مخصص", "Mobile-first": "مصمم للجوال أولًا", "Fast loading": "تحميل سريع", "Scroll animation": "حركة مع التمرير", "3D-ready": "جاهز للأبعاد الثلاثية", "SEO basics": "أساسيات تحسين محركات البحث", "SSL security": "أمان SSL", "2 revision rounds": "جولتا تعديل", "Launch extras": "إضافات الإطلاق", "Promo videos": "فيديوهات ترويجية", "Social media content": "محتوى لمواقع التواصل", "Visitor analytics": "إحصاءات الزوار", "Clients": "عملاء", "worldwide.": "حول العالم.", "Remote-first and ready for any time zone. From London to New York to the Gulf — your site can be designed, built and launched from wherever you are.": "نعمل عن بُعد وجاهزون لأي منطقة زمنية. من لندن إلى نيويورك إلى الخليج — يمكن تصميم موقعك وبناؤه وإطلاقه أينما كنت.", "London, England": "لندن، إنجلترا", "Ready to deliver": "جاهز للتسليم", "New York, USA": "نيويورك، الولايات المتحدة", "Cairo, Egypt": "القاهرة، مصر", "Riyadh, Saudi Arabia": "الرياض، السعودية", "Dubai, UAE": "دبي، الإمارات", "Reviews": "التقييمات", "Your words": "كلماتك", "go here.": "مكانها هنا.", "I'm taking on my first clients now. Every spot below is saved for a real review — work with me and yours goes up, with your name and your city.": "أستقبل الآن أول عملائي. كل مساحة أدناه محجوزة لتقييم حقيقي — اعمل معي وسيُنشر تقييمك باسمك ومدينتك.", "This spot is saved for a real client in England. Work with me and your honest review goes right here.": "هذه المساحة محجوزة لعميل حقيقي من إنجلترا. اعمل معي وسيُنشر تقييمك الصادق هنا.", "Your name here": "اسمك هنا", "🇬🇧 London, England": "🇬🇧 لندن، إنجلترا", "Spot open": "مساحة متاحة", "This spot is saved for a real client in USA. Work with me and your honest review goes right here.": "هذه المساحة محجوزة لعميل حقيقي من الولايات المتحدة. اعمل معي وسيُنشر تقييمك الصادق هنا.", "🇺🇸 New York, USA": "🇺🇸 نيويورك، الولايات المتحدة", "This spot is saved for a real client in Egypt. Work with me and your honest review goes right here.": "هذه المساحة محجوزة لعميل حقيقي من مصر. اعمل معي وسيُنشر تقييمك الصادق هنا.", "🇪🇬 Cairo, Egypt": "🇪🇬 القاهرة، مصر", "This spot is saved for a real client in Saudi Arabia. Work with me and your honest review goes right here.": "هذه المساحة محجوزة لعميل حقيقي من السعودية. اعمل معي وسيُنشر تقييمك الصادق هنا.", "🇸🇦 Riyadh, Saudi Arabia": "🇸🇦 الرياض، السعودية", "This spot is saved for a real client in UAE. Work with me and your honest review goes right here.": "هذه المساحة محجوزة لعميل حقيقي من الإمارات. اعمل معي وسيُنشر تقييمك الصادق هنا.", "🇦🇪 Dubai, UAE": "🇦🇪 دبي، الإمارات", "Photo or avatar — replace anytime": "صورة أو أفاتار — يمكن تغييرها في أي وقت", "About": "من نحن", "Hi, I'm": "مرحبًا، أنا", "Dario.": "داريو.", "I founded Meltpoint Studio to make websites that feel alive — 3D, motion and sound that make people stop scrolling and remember your brand.": "أسست ميلت بوينت ستوديو لصناعة مواقع تنبض بالحياة — أبعاد ثلاثية وحركة وصوت تجعل الناس يتوقفون عن التمرير ويتذكرون علامتك التجارية.", "You work with me directly, from the first call to launch day. No middlemen, no templates, no surprise fees — just a site that's built for you and looks like nothing else online.": "تتعامل معي مباشرة، من أول مكالمة حتى يوم الإطلاق. بلا وسطاء، بلا قوالب جاهزة، بلا رسوم مفاجئة — فقط موقع مبني لك ولا يشبه أي موقع آخر.", "— Dario, Founder": "— داريو، المؤسس", "Promises": "وعودنا", "What you can": "ما يمكنك", "count on.": "الاعتماد عليه.", "On time, or 10% off": "في الموعد، أو خصم 10%", "If I miss the agreed launch date, you get 10% back.": "إذا تأخرت عن موعد الإطلاق المتفق عليه، تسترد 10%.", "7 days of free tweaks": "7 أيام من التعديلات المجانية", "Small changes after launch are on me for a full week.": "التعديلات الصغيرة بعد الإطلاق على حسابي لمدة أسبوع كامل.", "Fixed price": "سعر ثابت", "The quote you approve is the price you pay. No surprises.": "السعر الذي توافق عليه هو ما تدفعه. بلا مفاجآت.", "You own it": "الموقع ملكك", "Your website, your content, your domain — 100% yours.": "موقعك ومحتواك ونطاقك — ملكك بنسبة 100%.", "Good": "أسئلة", "questions.": "شائعة.", "Still unsure? Message me — I reply fast.": "ما زلت مترددًا؟ راسلني — أرد بسرعة.", "How does payment work?": "كيف يتم الدفع؟", "50% to start and 50% when your site goes live. Pay by card or bank transfer on the secure payment page. You see and approve everything before the final payment.": "50% للبدء و50% عند إطلاق موقعك. ادفع بالبطاقة أو بتحويل بنكي عبر صفحة الدفع الآمنة. ترى كل شيء وتوافق عليه قبل الدفعة الأخيرة.", "How many revisions do I get?": "كم عدد جولات التعديل؟", "Every package includes 2 rounds of revisions, plus 7 days of free small tweaks after launch.": "كل باقة تشمل جولتي تعديل، بالإضافة إلى 7 أيام من التعديلات الصغيرة المجانية بعد الإطلاق.", "What do you need from me?": "ماذا تحتاج مني؟", "Your logo, text and photos if you have them, plus a few websites you like. No content yet? Add copywriting and I'll write it for you.": "شعارك ونصوصك وصورك إن وُجدت، وبعض المواقع التي تعجبك. لا يوجد محتوى بعد؟ أضف خدمة كتابة المحتوى وسأكتبه لك.", "Who owns the website?": "من يملك الموقع؟", "You do — the design, the content and the domain are 100% yours once the final payment is made.": "أنت — التصميم والمحتوى والنطاق ملكك بالكامل بعد سداد الدفعة الأخيرة.", "Is hosting included?": "هل الاستضافة مشمولة؟", "Launch is included: I set up fast, secure hosting and connect your domain. Your domain itself is bought in your name (usually about $12 a year).": "الإطلاق مشمول: أجهز استضافة سريعة وآمنة وأربط نطاقك. يُشترى النطاق نفسه باسمك (عادةً حوالي 12 دولارًا سنويًا).", "Will it work on phones?": "هل سيعمل على الجوال؟", "Yes. Every site is designed mobile-first and tested on phones, tablets and desktops.": "نعم. كل موقع مصمم للجوال أولًا ومختبر على الهواتف والأجهزة اللوحية وأجهزة الكمبيوتر.", "Can you upgrade my existing website?": "هل يمكنك تطوير موقعي الحالي؟", "Yes — choose \"Upgrade my website\" on the pricing page to add 3D, animations, a redesign and more.": "نعم — اختر \"تطوير موقعي\" في صفحة الأسعار لإضافة الأبعاد الثلاثية والحركة وإعادة التصميم وغير ذلك.", "What happens after launch?": "ماذا يحدث بعد الإطلاق؟", "You get 7 days of free tweaks. After that, add a month of updates any time, or message me for one-off changes.": "تحصل على 7 أيام من التعديلات المجانية. بعدها يمكنك إضافة شهر من التحديثات في أي وقت، أو مراسلتي لأي تعديل منفرد.", "Next": "التالي", "Let's build": "لنبنِ", "yours.": "موقعك.", "Have a project in mind? Tell me what you're making — 3D, animated or both.": "لديك مشروع في بالك؟ أخبرني بما تريد — ثلاثي الأبعاد أو متحرك أو كلاهما.", "Build your package": "صمّم باقتك", "Book a free call": "احجز مكالمة مجانية", "Name": "الاسم", "Email": "البريد الإلكتروني", "3D Website": "موقع ثلاثي الأبعاد", "Animated Website": "موقع متحرك", "Landing Page": "صفحة هبوط", "Portfolio": "معرض أعمال", "Business Website": "موقع شركة", "Online Store": "متجر إلكتروني", "Restaurant / Café": "مطعم / مقهى", "Event / Wedding Site": "موقع فعالية / زفاف", "Product Launch Page": "صفحة إطلاق منتج", "Upgrade my website": "تطوير موقعي", "Free 15-min call": "مكالمة مجانية 15 دقيقة", "Not sure yet": "لم أقرر بعد", "Budget": "الميزانية", "Under $1,000": "أقل من 1,000$", "Message": "الرسالة", "Send message →": "أرسل الرسالة ←", "✉ [your email]": "✉ [بريدك الإلكتروني]", "WhatsApp [your number]": "واتساب [رقمك]", "Instagram [@handle]": "إنستغرام [@الحساب]", "LinkedIn [link]": "لينكدإن [الرابط]", "← Back to site": "→ العودة للموقع", "Build your": "صمّم", "package.": "باقتك.", "Pick a website, a timeline and any extras. Your price updates instantly — no hidden fees, fixed quote.": "اختر نوع الموقع والمدة وأي إضافات. يتحدث السعر فورًا — بلا رسوم خفية، وبسعر ثابت.", "New website": "موقع جديد", "Choose your website": "اختر موقعك", "One high-impact page for a product, event or campaign.": "صفحة واحدة قوية التأثير لمنتج أو فعالية أو حملة.", "A personal site that shows your work and gets you hired.": "موقع شخصي يعرض أعمالك ويجلب لك الفرص.", "Popular": "الأكثر طلبًا", "Scroll stories, reveals and motion on every section.": "قصص مع التمرير وظهور تدريجي وحركة في كل قسم.", "Up to 5 pages for your brand, studio, shop or service.": "حتى 5 صفحات لعلامتك أو استوديوك أو متجرك أو خدمتك.", "Signature": "الأبرز", "A real-time 3D object or scene at the heart of your site.": "مجسم أو مشهد ثلاثي الأبعاد حي في قلب موقعك.", "Build hype for your new product — launch countdown and email signup.": "اصنع الحماس لمنتجك الجديد — عدّاد تنازلي للإطلاق وتسجيل بالبريد.", "Date, schedule, venue, photos and an RSVP form.": "التاريخ والبرنامج والمكان والصور ونموذج تأكيد الحضور.", "Menu, photos, opening hours, map and reservations link.": "قائمة الطعام والصور وساعات العمل والخريطة ورابط الحجز.", "Small shop — up to 20 products with secure checkout.": "متجر صغير — حتى 20 منتجًا مع دفع آمن.", "Pick as many upgrades as you like — they stack.": "اختر ما تشاء من التطويرات — يمكن جمعها معًا.", "Your current website": "موقعك الحالي", "Built with": "مبني بـ", "Custom code": "برمجة مخصصة", "Not sure": "لست متأكدًا", "Custom-code and WordPress sites can be upgraded directly. For Wix, Squarespace or Shopify, upgrades are added as embedded sections or a rebuilt page — I'll confirm what's possible before you pay.": "يمكن تطوير المواقع المبرمجة خصيصًا ومواقع ووردبريس مباشرة. أما Wix وSquarespace وShopify فتُضاف التطويرات كأقسام مدمجة أو صفحة معاد بناؤها — وسأؤكد لك الممكن قبل الدفع.", "Choose your timeline": "اختر المدة", "2 weeks": "أسبوعان", "14 days to launch": "14 يومًا حتى الإطلاق", "Standard": "عادي", "1 week": "أسبوع", "7 days to launch": "7 أيام حتى الإطلاق", "Express +15%": "سريع +15%", "3 days": "3 أيام", "3 days to launch": "3 أيام حتى الإطلاق", "Rush +40%": "عاجل +40%", "Add extras": "أضف إضافات", "Extra page": "صفحة إضافية", "Each additional page": "لكل صفحة إضافية", "3D hero object": "مجسم رئيسي ثلاثي الأبعاد", "Add a 3D centerpiece to any site": "أضف مجسمًا ثلاثي الأبعاد لأي موقع", "Sound design": "تصميم صوتي", "Interactive web audio": "صوت تفاعلي في الموقع", "Copywriting": "كتابة المحتوى", "All headlines & text written for you": "نكتب لك جميع العناوين والنصوص", "Launch promo video": "فيديو ترويجي للإطلاق", "Short video for social media": "فيديو قصير لمواقع التواصل", "Domain setup": "إعداد النطاق", "Connect yourname.com with SSL": "ربط yourname.com مع شهادة SSL", "1 month of updates": "شهر من التحديثات", "Changes & support after launch": "تعديلات ودعم بعد الإطلاق", "Your quote": "عرض السعر", "Prices in US dollars": "الأسعار بالدولار الأمريكي", "Included": "مشمول", "50% to start": "50% للبدء", "50% on launch": "50% عند الإطلاق", "Request this package →": "اطلب هذه الباقة ←", "Copy your package summary and send it to me:": "انسخ ملخص باقتك وأرسله لي:", "Copy summary": "نسخ الملخص", "Contact: [add your email or socials]": "التواصل: [أضف بريدك أو حساباتك]", "Every package includes mobile-friendly design, launch on fast hosting, and 2 rounds of revisions.": "كل باقة تشمل تصميمًا متوافقًا مع الجوال، وإطلاقًا على استضافة سريعة، وجولتي تعديل.", "Legal": "قانوني", "Privacy": "الخصوصية", "policy.": "سياسة", "Template — please review and adapt for your country before relying on it.": "نموذج — يُرجى مراجعته وتكييفه وفق بلدك قبل الاعتماد عليه.", "What I collect": "ما أجمعه", "When you contact me or request a package, I receive the details you send — such as your name, email, phone number, website address and project information.": "عند تواصلك معي أو طلبك باقة، أستلم البيانات التي ترسلها — مثل اسمك وبريدك ورقم هاتفك وعنوان موقعك ومعلومات مشروعك.", "How I use it": "كيف أستخدمها", "Only to reply to you, prepare quotes, deliver your project and send invoices. I never sell your information.": "فقط للرد عليك وإعداد عروض الأسعار وتسليم مشروعك وإرسال الفواتير. لا أبيع بياناتك أبدًا.", "Analytics": "الإحصاءات", "This site may use privacy-friendly visitor statistics (page views and country) that do not identify you personally.": "قد يستخدم هذا الموقع إحصاءات زوار تحترم الخصوصية (مشاهدات الصفحات والدولة) لا تكشف هويتك.", "Third parties": "الأطراف الثالثة", "Hosting, email and payment providers process data on my behalf only to provide their services.": "تعالج شركات الاستضافة والبريد والدفع البيانات نيابةً عني فقط لتقديم خدماتها.", "Your rights": "حقوقك", "You can ask me to see, correct or delete your information at any time by getting in touch.": "يمكنك أن تطلب الاطلاع على بياناتك أو تصحيحها أو حذفها في أي وقت بالتواصل معي.", "Contact": "التواصل", "Questions about privacy? Use the contact details on the main page.": "أسئلة حول الخصوصية؟ استخدم بيانات التواصل في الصفحة الرئيسية.", "Terms of": "شروط", "service.": "الخدمة.", "Quotes & payment": "عروض الأسعار والدفع", "Prices are fixed once a quote is approved. 50% is due to start the project and 50% before the site goes live. Prices are in USD unless agreed otherwise.": "الأسعار ثابتة بعد الموافقة على العرض. تُدفع 50% لبدء المشروع و50% قبل إطلاق الموقع. الأسعار بالدولار الأمريكي ما لم يُتفق على غير ذلك.", "Timeline": "المدة", "The timeline starts once the deposit and required content are received. If Meltpoint Studio misses the agreed launch date, 10% of the project price is refunded.": "تبدأ المدة بعد استلام الدفعة الأولى والمحتوى المطلوب. إذا تأخر ميلت بوينت ستوديو عن موعد الإطلاق المتفق عليه، يُسترد 10% من سعر المشروع.", "Revisions": "التعديلات", "Each package includes 2 rounds of revisions and 7 days of free small tweaks after launch. Larger changes are quoted separately.": "كل باقة تشمل جولتي تعديل و7 أيام من التعديلات الصغيرة المجانية بعد الإطلاق. التغييرات الأكبر تُسعّر بشكل منفصل.", "Ownership": "الملكية", "After full payment, you own your website design, content and domain.": "بعد السداد الكامل، تملك تصميم موقعك ومحتواه ونطاقه.", "Cancellations & refunds": "الإلغاء والاسترداد", "The deposit covers work already started and is non-refundable once design work begins. If you cancel later, you pay only for the work completed.": "تغطي الدفعة الأولى العمل الذي بدأ، ولا تُسترد بعد بدء التصميم. إذا ألغيت لاحقًا، تدفع فقط مقابل العمل المنجز.", "Third-party costs": "تكاليف الأطراف الثالثة", "Domains, online store platforms and payment providers may charge their own fees, which are paid by the client.": "قد تفرض جهات النطاقات ومنصات المتاجر وشركات الدفع رسومها الخاصة، ويدفعها العميل.", "Chat with us": "تحدث معنا", "© 2026 Meltpoint Studio · Founded by Dario": "© 2026 ميلت بوينت ستوديو · أسسه داريو", "FAQ": "الأسئلة الشائعة", "Terms": "الشروط", "Your name": "اسمك", "Tell me about your project, timeline and any sites you love.": "أخبرني عن مشروعك والمدة وأي مواقع تعجبك.", "Kickoff": "الانطلاق", "Design preview": "معاينة التصميم", "Build & review": "البناء والمراجعة", "Kickoff + design": "الانطلاق + التصميم", "Choose your upgrades": "اختر التطويرات", "Wow factor": "عامل الإبهار", "Add a 3D centerpiece": "أضف مجسمًا ثلاثي الأبعاد", "A real-time 3D object or scene on your homepage.": "مجسم أو مشهد ثلاثي الأبعاد حي في صفحتك الرئيسية.", "Add animations": "أضف حركة", "Scroll reveals, transitions and motion across your site.": "ظهور تدريجي وانتقالات وحركة في أنحاء موقعك.", "Full redesign": "إعادة تصميم كاملة", "A fresh modern look — your content, rebuilt beautifully.": "مظهر عصري جديد — محتواك نفسه، بشكل أجمل.", "New homepage hero": "واجهة رئيسية جديدة", "A striking first screen that makes visitors stay.": "شاشة أولى لافتة تجعل الزوار يبقون.", "Speed & mobile fix": "تحسين السرعة والجوال", "Faster loading, better on phones, cleaner code.": "تحميل أسرع، وأداء أفضل على الجوال، وبنية أنظف.", "Move to fast hosting": "الانتقال لاستضافة سريعة", "Relaunch on premium fast hosting with your domain.": "إعادة إطلاق على استضافة مميزة وسريعة مع نطاقك.", "Approximate — invoiced in USD": "تقريبي — الفاتورة بالدولار الأمريكي", "Contact:": "التواصل:", "Message sent ✓": "تم الإرسال ✓", "Almost there.": "تبقّى القليل.", "Copy message": "نسخ الرسالة", "Send on WhatsApp": "أرسل عبر واتساب", "Please add your name and a valid email.": "يرجى إضافة اسمك وبريد إلكتروني صحيح.", "Let go": "اترك", "Boom": "بووم", "Copied ✓": "تم النسخ ✓", "FROM": "يبدأ من", "Your name (for the quote)": "اسمك (لعرض السعر)", "Company (optional)": "الشركة (اختياري)", "Promo code": "رمز الخصم", "Apply": "تطبيق", "Pay 50% deposit →": "ادفع 50% مقدمًا ←", "Download quote (PDF)": "تحميل العرض (PDF)", "Fill your project brief →": "املأ موجز مشروعك ←", "Upgrade demo": "عرض التطوير", "Drag to see the": "اسحب لترى", "difference.": "الفرق.", "Same business, same content. Left: a typical website. Right: after a Meltpoint upgrade.": "نفس النشاط ونفس المحتوى. يسارًا: موقع عادي. يمينًا: بعد تطوير ميلت بوينت.", "Before": "قبل", "After": "بعد", "Upgrade my website →": "طوّر موقعي ←", "Effect gallery": "معرض المؤثرات", "Pick your": "اختر", "wow.": "إبهارك.", "Signature effects I can build into your site. Tap one to ask about it.": "مؤثرات مميزة يمكنني إضافتها لموقعك. اضغط على أي منها للسؤال عنه.", "Glass core": "النواة الزجاجية", "A glowing 3D centerpiece that reacts to the cursor.": "مجسم ثلاثي الأبعاد متوهج يتفاعل مع المؤشر.", "Melting screens": "شاشات ذائبة", "Liquid panels that drip and glitch as you scroll.": "ألواح سائلة تسيل وتتشوش مع التمرير.", "Particle cloud": "سحابة الجزيئات", "Thousands of points that morph into shapes and your name.": "آلاف النقاط تتشكل إلى أشكال واسمك.", "3D device reveal": "كشف جهاز ثلاثي الأبعاد", "A product or laptop that opens and comes apart on scroll.": "منتج أو حاسوب يُفتح ويتفكك مع التمرير.", "Insights": "مقالات", "Before you": "قبل أن", "start.": "تبدأ.", "How much does a 3D website cost?": "كم تكلفة الموقع ثلاثي الأبعاد؟", "Landing page or full website?": "صفحة هبوط أم موقع كامل؟", "5 signs your website needs an upgrade": "5 علامات أن موقعك يحتاج تطويرًا", "Referrals": "الإحالات", "Refer a client,": "أحِل عميلًا،", "get $100.": "واحصل على 100$.", "Refer someone →": "أحِل شخصًا ←", "Newsletter": "النشرة البريدية", "Design tips &": "نصائح تصميم", "launch offers.": "وعروض إطلاق.", "One short email a month. No spam, unsubscribe anytime.": "رسالة قصيرة شهريًا. بلا إزعاج، ويمكنك الإلغاء في أي وقت.", "Subscribe": "اشترك", "Calm mode": "الوضع الهادئ", "Motion: calm ✓": "الحركة: هادئة ✓", "Project brief": "موجز المشروع", "Tell me about": "أخبرني عن", "your project.": "مشروعك.", "Send brief →": "أرسل الموجز ←", "Brief": "الموجز", "Ask Meltpoint anything — e.g. “Which website do I need?”": "اسأل ميلت بوينت أي شيء — مثل: أي موقع أحتاج؟", "Ask": "اسأل", "→": "←", "UPGRADE": "تطوير", "Send your message directly:": "أرسل رسالتك مباشرة:", "Thanks! I'll get back to you shortly.": "شكرًا! سأرد عليك قريبًا.", "Select & copy above": "حدّد وانسخ النص أعلاه", "Re-": "إعادة", "Released": "انطلق"};
-  const PAT=[[/^Timeline · (.+)$/,m=>'المدة · '+(AR[m[1]]||m[1])],[/^Day (\d+)$/,m=>'اليوم '+m[1]],[/^(\d+)%$/,m=>m[0]]];
-  const SKIP='script,style,svg,canvas,#tty,.stage .view,#reqTxt,.cdone pre,.bot,textarea,input,select option[value]';
-  const orig=new WeakMap(); let on=false, obs=null, busy=false;
-  const tr=t=>{ const k=t.trim().replace(/\s+/g,' '); if(!k) return null; if(AR[k]) return AR[k]; for(const [re,f] of PAT){ const m=k.match(re); if(m) return f(m); } return null; };
-  function walk(root){ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{ const e=n.parentElement; return (!e||e.closest(SKIP))?2:1; }}); let n; const list=[]; while(n=w.nextNode()) list.push(n);
-    list.forEach(n=>{ if(on){ const v=tr(n.nodeValue); if(v!==null&&n.nodeValue!==v){ if(!orig.has(n)) orig.set(n,n.nodeValue); const lead=n.nodeValue.match(/^\s*/)[0], tail=n.nodeValue.match(/\s*$/)[0]; n.nodeValue=lead+v+tail; } }
-      else if(orig.has(n)){ n.nodeValue=orig.get(n); orig.delete(n); } });
-    (root.querySelectorAll?root:document).querySelectorAll('[placeholder]').forEach(el=>{ if(on){ if(!el.dataset.ph) el.dataset.ph=el.placeholder; const v=tr(el.dataset.ph); if(v) el.placeholder=v; } else if(el.dataset.ph){ el.placeholder=el.dataset.ph; } }); }
-  function set(v){ on=v; busy=true; document.documentElement.lang=on?'ar':'en'; document.documentElement.dir=on?'rtl':'ltr'; document.body.classList.toggle('ar',on);
-    walk(document.body); busy=false; const b=document.getElementById('langBtn'); if(b){ b.textContent=on?'EN':'عربي'; b.setAttribute('aria-label',on?'Switch to English':'التبديل إلى العربية'); }
-    try{ localStorage.setItem('mp-lang',on?'ar':'en'); }catch(_){}
-    if(on&&!obs){ obs=new MutationObserver(ms=>{ if(busy||!on) return; busy=true; ms.forEach(m=>{ m.addedNodes.forEach(n=>{ if(n.nodeType===1) walk(n); else if(n.nodeType===3&&n.parentElement) walk(n.parentElement); }); if(m.type==='characterData'&&m.target.parentElement) walk(m.target.parentElement); }); busy=false; });
-      obs.observe(document.body,{childList:true,subtree:true,characterData:true}); }
-    window.dispatchEvent(new Event('resize')); }
-  document.getElementById('langBtn').addEventListener('click',()=>set(!on));
+  const b=document.getElementById('langBtn'); let started=false, q=[];
+  function load(cb){ if(window.mpSetAr){ cb&&cb(); return; } if(cb) q.push(cb); if(started) return; started=true;
+    const sc=document.createElement('script'); sc.src='/ar.js'; sc.onload=()=>{ q.forEach(f=>f()); q=[]; }; document.head.appendChild(sc); }
+  if(b) b.addEventListener('click',()=>load(()=>window.mpSetAr(!window.mpArOn())));
   let saved=null; try{ saved=localStorage.getItem('mp-lang'); }catch(_){}
-  if(saved==='ar') set(true);
+  if(saved==='ar') load();
 })();
 </script>
 <script>
@@ -1762,7 +1701,7 @@ if(window.SITE.web3formsKey&&!window.SITE.formEndpoint){ const EP='https://api.w
 <script>
 (function(){
   /* pause CSS animations in sections that are off-screen */
-  const sel='#effects,#before-after,.studio .stage,.revs,.concepts,#worldwide,.hold';
+  const sel='.revs,.themes,.hold';
   const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('paused',!e.isIntersecting)),{rootMargin:'100px'});
   document.querySelectorAll(sel).forEach(el=>{ el.classList.add('paused'); io.observe(el); });
   /* before/after pins */
@@ -1838,6 +1777,8 @@ const polished=new THREE.MeshPhysicalMaterial({color:'#cfc9bf',metalness:.75,rou
 const copper=new THREE.MeshPhysicalMaterial({color:'#b8423a',metalness:.7,roughness:.66,anisotropy:.4,roughnessMap:brush});
 const darkMetal=new THREE.MeshPhysicalMaterial({color:'#2b2a2c',metalness:.65,roughness:.78,roughnessMap:brush,anisotropy:.7});
 const glass=new THREE.MeshPhysicalMaterial({color:'#fff6ee',metalness:0,roughness:.3,transmission:1,thickness:1.4,ior:1.5,dispersion:2.5,flatShading:true,envMapIntensity:.4,specularIntensity:.55});
+const PHONE=matchMedia('(pointer:coarse)').matches;
+if(PHONE){ glass.transmission=0; glass.dispersion=0; glass.thickness=0; glass.transparent=true; glass.opacity=.42; [satin,copper,darkMetal].forEach(m=>{ m.anisotropy=0; }); }
 const SPARK=new THREE.Color('#ff6a3d');
 const sparkMat=new THREE.MeshBasicMaterial({color:SPARK.clone().multiplyScalar(6)});
 const mats=[satin,polished,copper,darkMetal,glass,sparkMat];
@@ -1949,7 +1890,7 @@ const glitchPass=new ShaderPass(GLITCH); composer.addPass(glitchPass);
 // Lite mode: lighter effects on slow or data-saving devices
 const nav=navigator; let lite=!!((nav.connection&&nav.connection.saveData)||(nav.deviceMemory&&nav.deviceMemory<=4)||(nav.hardwareConcurrency&&nav.hardwareConcurrency<=4)||matchMedia('(pointer:coarse)').matches);
 function goLite(){ lite=true; trails.enabled=false; glitchPass.enabled=false; bloom.resolution&&bloom.setSize&&0; DPR=1; resize&&resize(); }
-if(lite){ trails.enabled=false; glitchPass.enabled=false; DPR=1; renderer.setPixelRatio(1); }
+if(lite){ trails.enabled=false; glitchPass.enabled=false; DPR=1; renderer.setPixelRatio(1); if(matchMedia('(pointer:coarse)').matches) bloom.enabled=false; }
 composer.addPass(new OutputPass());
 
 // ---------- Scroll cue list ----------
@@ -2213,6 +2154,42 @@ document.addEventListener('visibilitychange',()=>{ if(document.hidden){ cancelAn
   }
   if(reduce){ S.forEach(s=>{ if(s[0]==='l') L.appendChild(log(s[1],s[2])); else if(s[0]!=='t') M.appendChild(msg(s[0],s[1],s[2])); }); return; }
   if('IntersectionObserver' in window){ new IntersectionObserver(es=>{ vis=es[0].isIntersecting; if(vis) loop(); },{threshold:.25}).observe(live); } else { vis=true; loop(); }
+})();
+</script>
+
+<script>
+(function(){
+  const L=document.getElementById('thList'), V=document.getElementById('thView'), U=document.getElementById('thUrl'); if(!L) return;
+  const T=[
+   {id:'luxe',n:'Minimal Luxe',f:'Fashion · beauty',c:['#f5efe6','#c7a985','#2a211b'],u:'maisonelle.com',b:'MAISON ÉLLE',nav:['Shop','Journal','Stores'],cta:'Bag (0)',ey:'New collection',h:'Quiet <i>luxury</i>, made to last.',p:'Timeless pieces in natural fabrics, designed in small batches.',a:'Discover',r:['Silk','Linen','Cashmere']},
+   {id:'neon',n:'Dark Neon',f:'Tech · gaming',c:['#05030c','#33f5ff','#ff2bd6'],u:'pulse.gg',b:'PULSE//',nav:['Games','Events','Store'],cta:'Sign in',ey:'Season 04 live',h:'Level up your night.',p:'Tournaments, drops and live streams — all in one place.',a:'Join the arena',r:['Ranked','Live now','Rewards']},
+   {id:'cafe',n:'Warm Café',f:'Restaurants · cafés',c:['#2b1810','#c98a52','#f2b880'],u:'emberandbean.com',b:'Ember & Bean',nav:['Menu','Visit','Order'],cta:'Book a table',ey:'Since 2019',h:'Slow coffee, <i>warm</i> rooms.',p:'Single-origin roasts and fresh pastries, every morning from 7.',a:'See the menu',r:['Espresso','Brunch','Pastries']},
+   {id:'brutal',n:'Bold Brutalist',f:'Agencies · creators',c:['#ffe600','#0a0a0a','#ff3b30'],u:'loudstudio.co',b:'LOUD®',nav:['Work','Team','Contact'],cta:'Hire us',ey:'Creative agency',h:'Make noise.',p:'Brands that refuse to blend in. Strategy, design and launch.',a:'See our work',r:['Branding','Campaigns','Web']},
+   {id:'pastel',n:'Soft Pastel',f:'Salons · wellness',c:['#fde8ef','#c9b8ff','#b6619b'],u:'bloomskin.studio',b:'bloom.',nav:['Treatments','Prices','About'],cta:'Book now',ey:'Skin & spa',h:'Glow, <i>gently.</i>',p:'Calm, expert treatments for skin that feels like yours again.',a:'Book a facial',r:['Facials','Massage','Nails']},
+   {id:'corp',n:'Corporate Clean',f:'Finance · consulting',c:['#ffffff','#5b8cff','#1747c7'],u:'northpeak.co',b:'NorthPeak',nav:['Services','Insights','Careers'],cta:'Talk to us',ey:'Advisory & finance',h:'Clear numbers. Confident decisions.',p:'Accounting, tax and growth advice for ambitious companies.',a:'Book a consultation',r:['Tax','Audit','Growth']},
+   {id:'organic',n:'Earthy Organic',f:'Natural products · food',c:['#eef0e4','#8fae6b','#4f6b3a'],u:'rootandleaf.co',b:'Root & Leaf',nav:['Shop','Farm','Recipes'],cta:'Basket',ey:'Grown slowly',h:'Good food starts in <i>good soil.</i>',p:'Organic boxes from local farms, delivered every week.',a:'Build your box',r:['Veg box','Herbs','Honey']},
+   {id:'retro',n:'Retro Wave',f:'Events · music',c:['#1b0638','#ff3e8a','#ffcc33'],u:'neonnights.live',b:'NEON NIGHTS',nav:['Line-up','Tickets','Venue'],cta:'Tickets',ey:'Fri 12 Dec',h:'Back to the future.',p:'An all-night synthwave party with live sets and visuals.',a:'Get tickets',r:['Line-up','VIP','Merch']},
+   {id:'glass',n:'Glass Futurist',f:'Apps · startups',c:['#0d1030','#6a5cff','#00c2ff'],u:'orbit.app',b:'Orbit',nav:['Product','Pricing','Docs'],cta:'Get started',ey:'Now in beta',h:'Your team, in perfect orbit.',p:'Plan, chat and ship together — in one beautifully simple app.',a:'Start free',r:['Tasks','Chat','Reports']},
+   {id:'arab',n:'Arabian Elegance',f:'Luxury · Middle East',c:['#08201b','#16443a','#d8b46a'],u:'dar-alnakhla.ae',b:'دار النخلة',nav:['المجموعة','المتاجر','تواصل'],cta:'احجز',ey:'مجموعة رمضان',h:'فخامة تليق بك',p:'عطور وهدايا فاخرة مصنوعة بحب، تصلك أينما كنت.',a:'تسوّق الآن',r:['عطور','بخور','هدايا']}
+  ];
+  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/&lt;(\/?)i&gt;/g,'<$1i>');
+  L.innerHTML=T.map((t,i)=>'<button class="thb" role="tab" aria-selected="false" data-i="'+i+'"><span class="sw">'+t.c.map(c=>'<s style="background:'+c+'"></s>').join('')+'</span><span>'+t.n+'<small>'+t.f+'</small></span></button>').join('');
+  const vis=id=>id==='corp'?'<b style="height:40%"></b><b style="height:62%"></b><b style="height:50%"></b><b style="height:82%"></b><b style="height:70%"></b>':id==='glass'?'<b></b><b></b>':'';
+  let cur=-1;
+  function show(i){ if(i===cur) return; cur=i; const t=T[i];
+    [...L.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i?'true':'false'));
+    U.textContent=t.u; const g=document.getElementById('thGo'); if(g) g.firstChild.nodeValue='Build my website in '+t.n+' style ';
+    V.innerHTML='<div class="tp t-'+t.id+'"><nav><b>'+esc(t.b)+'</b>'+t.nav.map(n=>'<span>'+esc(n)+'</span>').join('')+'<em>'+esc(t.cta)+'</em></nav><div class="hero"><div><small class="ey">'+esc(t.ey)+'</small><h4>'+esc(t.h)+'</h4><p>'+esc(t.p)+'</p><a>'+esc(t.a)+'</a></div><div class="hv">'+vis(t.id)+'</div></div><div class="row">'+t.r.map(r=>'<div>'+esc(r)+'</div>').join('')+'</div></div>'; }
+  let auto=true, timer=null;
+  const save=()=>{ window.mpStyle=T[cur].n; try{ sessionStorage.setItem('mpStyle',T[cur].n); }catch(_){} dispatchEvent(new Event('mpstyle')); };
+  const pick=e=>{ const b=e.target.closest('.thb'); if(!b) return; auto=false; show(+b.dataset.i); if(e.type==='click') save(); };
+  const go=document.getElementById('thGo'); if(go) go.addEventListener('click',()=>{ auto=false; save(); });
+  L.addEventListener('mouseover',pick); L.addEventListener('focusin',pick); L.addEventListener('click',pick);
+  show(0);
+  const tick=()=>{ if(auto) show((cur+1)%T.length); };
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+    new IntersectionObserver(es=>{ clearInterval(timer); if(es[0].isIntersecting&&auto) timer=setInterval(tick,3200); },{threshold:.3}).observe(V);
+  }
 })();
 </script>
 </body>

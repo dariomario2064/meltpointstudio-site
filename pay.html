@@ -156,6 +156,7 @@ const total=Math.max(0,Math.round(+q.get('t')||0));
 let part=q.get('p')==='bal'?'bal':'dep', cur=(q.get('c')||'USD').toUpperCase(); if(!PAY.rates[cur]) cur='USD';
 const items=(q.get('i')||'').split('|').map(s=>s.trim()).filter(Boolean).slice(0,12);
 const tl=q.get('tl')||'';
+const sty=(q.get('st')||'').slice(0,60);
 const list=k=>(q.get(k)||'').split(',').map(x=>x.trim()).filter(Boolean);
 const pick={mode:q.get('m')==='up'?'up':'new',type:q.get('ty')||'',ups:list('up'),speed:q.get('sp')||'',adds:list('ad'),promo:q.get('pr')||''};
 const locked=!!(PAY.checkoutUrl&&pick.speed&&(pick.type||pick.ups.length));
@@ -185,7 +186,7 @@ function render(){
   $('amt').textContent=fmt(usdPart()); $('amtCur').textContent=cur;
   $('amtLbl').textContent=part==='dep'?'50% deposit — due now':'Final 50% — due at launch';
   $('amtNote').textContent=`Project total ${fmt(total)} ${cur}`+(cur!=='USD'?' · converted from USD at an approximate rate':'');
-  $('lines').innerHTML='<p style="margin-bottom:4px"><b>Your package</b></p>'+(items.length?items.map(x=>`<div class="row"><span>${esc(x)}</span></div>`).join(''):'')+(tl?`<div class="row"><span>Timeline</span><b>${esc(tl)}</b></div>`:'')+`<div class="row"><span>Total</span><b style="color:var(--bone)">${fmt(total)} ${cur}</b></div>`;
+  $('lines').innerHTML='<p style="margin-bottom:4px"><b>Your package</b></p>'+(items.length?items.map(x=>`<div class="row"><span>${esc(x)}</span></div>`).join(''):'')+(tl?`<div class="row"><span>Timeline</span><b>${esc(tl)}</b></div>`:'')+(sty?`<div class="row"><span>Design style</span><b>${esc(sty)}</b></div>`:'')+`<div class="row"><span>Total</span><b style="color:var(--bone)">${fmt(total)} ${cur}</b></div>`;
   const rows=bankRows();
   $('det').innerHTML=rows.length?rows.map(([k,v],n)=>`<div class="d"><div><small>${esc(k)}</small><b id="dv${n}">${esc(v)}</b></div>${k==='Note'||k==='Bank'||k==='Account type'?'':`<button class="cp" type="button" data-copy="dv${n}">Copy</button>`}</div>`).join(''):`<p class="msg" style="margin:4px 0 0">I'll email you my bank details for this transfer.</p><button class="btn ghost" type="button" id="askBank" style="margin-top:10px">Email me the bank details →</button><p class="msg" id="askMsg"></p>`;
   const sl=PAY.stripeLink; $('cardBox').hidden=!(sl||locked);
@@ -196,7 +197,7 @@ function render(){
 }
 document.addEventListener('click',async e=>{
   const cb=e.target.closest('#cardBtn'); if(cb&&locked){ e.preventDefault(); if(cb.dataset.busy) return; cb.dataset.busy='1'; const t0=cb.textContent; cb.textContent='Opening secure checkout…';
-    try{ const r=await fetch(PAY.checkoutUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...pick,part,ref,email:$('em').value.trim(),back:location.search})}); const j=await r.json(); if(r.ok&&j.url){ location.href=j.url; return; } throw new Error(j.error||'failed'); }
+    try{ const r=await fetch(PAY.checkoutUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...pick,style:sty,part,ref,email:$('em').value.trim(),back:location.search})}); const j=await r.json(); if(r.ok&&j.url){ location.href=j.url; return; } throw new Error(j.error||'failed'); }
     catch(_){ delete cb.dataset.busy; cb.textContent=t0; $('cardHint').innerHTML=`Card checkout couldn't open just now. Please try again in a moment, pay by bank transfer below, or <a href="index.html#contact">contact me</a> with reference <b>${ref}</b>.`; }
     return; }
   const p=e.target.closest('#which button'); if(p){ part=p.dataset.p; render(); return; }
@@ -209,7 +210,7 @@ async function notify(kind){
   if(!PAY.web3formsKey) return false;
   const body={access_key:PAY.web3formsKey,from_name:'Meltpoint Studio website',subject:`${kind==='paid'?'💸 Payment sent':kind==='bank'?'🏦 Send bank details':'Payment page opened'} — ${ref} — ${fmt(usdPart())} ${cur}`,
     name:$('nm').value.trim(),email:$('em').value.trim(),whatsapp:$('wa').value.trim(),
-    message:`${kind==='paid'?'Client says they have SENT the payment.':kind==='bank'?'Client asked for bank details — please email them.':'Client opened the payment details.'}\nReference: ${ref}\nPaying: ${part==='dep'?'50% deposit':'Final 50%'} — ${fmt(usdPart())} ${cur}\nProject total: ${fmt(total)} ${cur} ($${total.toLocaleString('en-US')} USD)\nPackage: ${items.join(', ')}${tl?'\nTimeline: '+tl:''}`};
+    message:`${kind==='paid'?'Client says they have SENT the payment.':kind==='bank'?'Client asked for bank details — please email them.':'Client opened the payment details.'}\nReference: ${ref}\nPaying: ${part==='dep'?'50% deposit':'Final 50%'} — ${fmt(usdPart())} ${cur}\nProject total: ${fmt(total)} ${cur} ($${total.toLocaleString('en-US')} USD)\nPackage: ${items.join(', ')}${sty?'\nDesign style: '+sty:''}${tl?'\nTimeline: '+tl:''}`};
   try{ const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}); return r.ok; }catch(_){ return false; }
 }
 $('gate').onsubmit=e=>{ e.preventDefault(); $('gateCard').hidden=true; $('bankCard').hidden=false; render(); $('bankCard').scrollIntoView({behavior:'smooth',block:'start'}); notify('open'); };
