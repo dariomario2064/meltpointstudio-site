@@ -45,6 +45,7 @@ jobs:
         run: |
           mkdir -p _site
           cp *.html _site/
+          cp *.js _site/ 2>/dev/null || true
           [ -f CNAME ] && cp CNAME _site/ || true
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
