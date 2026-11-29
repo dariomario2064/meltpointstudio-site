@@ -111,7 +111,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 60px;color:var(--mute);fo
       <div class="log" id="log"></div>
     </div></div>
     <div class="ctrls"><button type="button" id="replay">↻ Replay call</button><button type="button" id="snd" aria-pressed="false">🔈 Sound off</button></div>
-    <p class="note" id="snote" hidden>Sound isn't supported in this browser. Try Safari or Chrome.</p><p class="note">This is our own Meltpoint assistant. Yours answers for your business, with your real hours, prices and calendar.</p>
+    <p class="note" id="snote" hidden>Tap Sound on again if you don't hear anything, and check your phone isn't on silent.</p><p class="note">This is our own Meltpoint assistant. Yours answers for your business, with your real hours, prices and calendar.</p>
   </div>
 </section>
 
@@ -191,26 +191,20 @@ var S=[
 ];
 var T=[],sec=0,clock=null,sound=false,scr=$('scr'),log=$('log');
 function later(f,ms){T.push(setTimeout(f,ms))}
-var VO=[];function loadV(){try{VO=speechSynthesis.getVoices().filter(function(x){return /^en/i.test(x.lang)})}catch(e){}}
-if(window.speechSynthesis){loadV();try{speechSynthesis.onvoiceschanged=loadV}catch(e){}}
-function pick(who){if(!VO.length)return null;
- var F=/samantha|ava|allison|susan|zoe|serena|karen|moira|tessa|kate|fiona|victoria|aria|jenny|emma|libby|sonia|natasha|michelle|female|zira|hazel|google us english$|google uk english female/i,
-     M=/daniel|alex|tom|aaron|nathan|evan|arthur|oliver|fred|guy|ryan|davis|tony|brian|andrew|christopher|eric|male|david|mark|george|google uk english male|reed|rocko/i,
-     Q=function(v){var n=v.name,sc=0;if(/premium|enhanced|natural|neural|online|siri/i.test(n))sc+=10;if(/google/i.test(n))sc+=4;if(/en[-_]us/i.test(v.lang))sc+=2;if(/en[-_]gb/i.test(v.lang))sc+=1;if(/compact|novelty|whisper|bad news|bells|boing|bubbles|cellos|organ|zarvox|trinoids|jester|superstar|albert|ralph|junior|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley/i.test(n))sc-=20;return sc},
-     want=who==='a'?M:F,other=who==='a'?F:M;
- var pool=VO.filter(function(v){return want.test(v.name)&&!(who==='a'&&F.test(v.name)&&!M.test(v.name))});
- if(!pool.length)pool=VO.filter(function(v){return !other.test(v.name)});if(!pool.length)pool=VO;
- pool.sort(function(x,y){return Q(y)-Q(x)});return pool[0]}
-function say(t,who,done){var fired=false,fin=function(){if(!fired){fired=true;done&&done()}};
- try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=who==='a'?1:1.03;u.pitch=1;var v=pick(who);if(v)u.voice=v;u.onend=fin;u.onerror=fin;speechSynthesis.speak(u);
-  later(fin,Math.max(2500,t.length*90))}catch(e){fin()}}
-function stop(){T.forEach(clearTimeout);T=[];clearInterval(clock);try{speechSynthesis.cancel()}catch(e){}}
+var aud=new Audio();aud.preload='none';var D=[6.58,5.54,12.96,1.92,7.9,2.02,6.48,2.93,4.58,2.62,7.61];
+var SIL=(function(){var n=800,b=new Uint8Array(44+n*2),v=new DataView(b.buffer),w=function(o,t){for(var k=0;k<t.length;k++)b[o+k]=t.charCodeAt(k)};w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,16000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);var x='';for(var k=0;k<b.length;k++)x+=String.fromCharCode(b[k]);return 'data:audio/wav;base64,'+btoa(x)})(),ld=0,lq=[];
+function loadA(cb){if(window.VA_AUDIO){cb&&cb();return}if(cb)lq.push(cb);if(ld)return;ld=1;var sc=document.createElement('script');sc.src='/va-audio.js?v=1';sc.async=true;
+ sc.onload=function(){var q=lq;lq=[];q.forEach(function(f){f()})};sc.onerror=function(){ld=0;$('snote').hidden=false};document.head.appendChild(sc)}
+function clip(i,done){var fired=false,fin=function(){if(!fired){fired=true;aud.onended=null;aud.onerror=null;done&&done()}};
+ try{aud.onended=fin;aud.onerror=function(){later(fin,1200)};aud.src=window.VA_AUDIO[i];var p=aud.play();if(p&&p.catch)p.catch(function(){$('snote').hidden=false;later(fin,1500)});
+  later(fin,(D[i]||5)*1000+2500)}catch(e){fin()}}
+function stop(){T.forEach(clearTimeout);T=[];clearInterval(clock);try{aud.pause();aud.onended=null}catch(e){}}
 function connect(){scr.className='screen talk';$('st').textContent='Connected';clock=setInterval(function(){sec++;$('tm').textContent='● '+Math.floor(sec/60)+':'+('0'+sec%60).slice(-2)},1000);step(0)}
 function run(now){stop();log.innerHTML='';sec=0;$('tm').textContent='';scr.className='screen ringing';$('st').textContent='Incoming call';
  if(now){connect();return}later(connect,2200)}
 function step(i){if(i>=S.length){later(fin,900);return}
- if(sound&&window.speechSynthesis){var s0=S[i],b0=document.createElement('div');b0.className='b '+s0[0];b0.innerHTML='<small>'+(s0[0]==='a'?'Meltpoint assistant':'Caller')+'</small>';b0.appendChild(document.createTextNode(s0[1]));log.appendChild(b0);while(log.children.length>5)log.removeChild(log.firstChild);
-  say(s0[2]||s0[1],s0[0],function(){later(function(){step(i+1)},350)});return}
+ if(sound){var s0=S[i],b0=document.createElement('div');b0.className='b '+s0[0];b0.innerHTML='<small>'+(s0[0]==='a'?'Meltpoint assistant':'Caller')+'</small>';b0.appendChild(document.createTextNode(s0[1]));log.appendChild(b0);while(log.children.length>5)log.removeChild(log.firstChild);
+  clip(i,function(){later(function(){step(i+1)},300)});return}
  var s=S[i],b=document.createElement('div');b.className='b '+s[0];b.innerHTML='<small>'+(s[0]==='a'?'Meltpoint assistant':'Caller')+'</small>';b.appendChild(document.createTextNode(s[1]));
  log.appendChild(b);while(log.children.length>5)log.removeChild(log.firstChild);
  later(function(){step(i+1)},Math.max(1700,s[1].length*48))}
@@ -219,12 +213,11 @@ function fin(){clearInterval(clock);scr.className='screen';$('st').textContent='
  var d=document.createElement('div');d.className='done';d.innerHTML='<b>✓ Booked automatically</b><div><span>Caller</span><span>Sara · salon owner</span></div><div><span>Interested in</span><span>Voice agent + website</span></div><div><span>Free call</span><span>Tomorrow, 3:00 pm</span></div><div><span>Text confirmation</span><span>Sent ✓</span></div>';log.appendChild(d);
  if(!sound)later(run,9000)}
 $('replay').onclick=run;$('replay2').onclick=function(){document.querySelector('.phone').scrollIntoView({behavior:'smooth',block:'center'});run()};
-$('snd').onclick=function(){sound=!sound;this.setAttribute('aria-pressed',sound);this.textContent=sound?'🔊 Sound on':'🔈 Sound off';
- if(!sound){try{speechSynthesis.cancel()}catch(e){}return}
- if(!window.speechSynthesis){$('snote').hidden=false;return}
- try{speechSynthesis.cancel();loadV();speechSynthesis.resume()}catch(e){}
- run(true)};
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){run();io.disconnect()}});io.observe(scr)}else run();
+$('snd').onclick=function(){sound=!sound;this.setAttribute('aria-pressed',sound);this.textContent=sound?'🔊 Sound on':'🔈 Sound off';$('snote').hidden=true;
+ if(!sound){try{aud.pause()}catch(e){}return}
+ stop();try{aud.src=SIL;var p=aud.play();if(p&&p.catch)p.catch(function(){})}catch(e){}
+ $('st').textContent='Connecting…';loadA(function(){if(sound)run(true)})};
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){run();io.disconnect();setTimeout(function(){loadA()},4000)}});io.observe(scr)}else run();
 /* ---- pricing ---- */
 var exp=false;function upd(){var tot=1500+(exp?400:0),dep=tot/2,f=function(n){return '$'+n.toLocaleString('en-US')};
  $('tot').innerHTML='Setup total <b>'+f(tot)+'</b> · deposit today <b>'+f(dep)+'</b> · then $220/mo';
